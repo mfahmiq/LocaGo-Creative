@@ -1,7 +1,63 @@
 {
-  "updatedAt": "30 Nov 2026, 21:57 WIB",
-  "total": 189,
+  "updatedAt": "30 Nov 2026, 23:06 WIB",
+  "total": 190,
   "items": [
+    {
+      "id": "sc-247",
+      "title": "Sistem Pendukung Keputusan (SPK) - Spk Efisiensi Produksi Tempe",
+      "slug": "spk-efisiensi-produksi-tempe",
+      "category": "Kecerdasan Buatan & SPK",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "Tugas Akhir Sistem Pendukung Keputusan\n\nProyek riil open-source asli dari GitHub (https://github.com/DimasSaputrazz/spk-efisiensi-produksi-tempe). Dilengkapi file database lengkap (spk/database/spk_tempe_saw.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Sistem Pendukung Keputusan (SPK) - Spk Efisiensi Produksi Tempe dengan database spk/database/spk_tempe_saw.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/spk-efisiensi-produksi-tempe/screenshot_1.webp",
+        "/screenshots/spk-efisiensi-produksi-tempe/screenshot_2.webp",
+        "/screenshots/spk-efisiensi-produksi-tempe/screenshot_3.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "30 November 2026",
+      "releaseDate": "30 November 2026",
+      "recentFastDownloads": 71,
+      "thumbnail": "/screenshots/spk-efisiensi-produksi-tempe/screenshot_1.webp",
+      "downloadsCount": 472,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "926 KB",
+      "tutorialSteps": [
+        "Ekstrak berkas `spk-efisiensi-produksi-tempe.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `spk/database/spk_tempe_saw.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/spk-efisiensi-produksi-tempe` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (DimasSaputrazz/spk-efisiensi-produksi-tempe) dengan source code lengkap",
+        "Disertai database asli (spk/database/spk_tempe_saw.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=spk-efisiensi-produksi-tempe&step=1&max=8",
+      "downloadUrlFast": "/downloads/spk-efisiensi-produksi-tempe.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/DimasSaputrazz/spk-efisiensi-produksi-tempe",
+      "stars": 0
+    },
     {
       "id": "sc-246",
       "title": "Sistem Presensi Karyawan & Absensi Online - Pbl Trpl1c 105 Cm Aplikasi Jadwal Keamanan Lingkungan",
