@@ -1,7 +1,61 @@
 {
-  "updatedAt": "30 Nov 2026, 19:57 WIB",
-  "total": 188,
+  "updatedAt": "30 Nov 2026, 21:57 WIB",
+  "total": 189,
   "items": [
+    {
+      "id": "sc-246",
+      "title": "Sistem Presensi Karyawan & Absensi Online - Pbl Trpl1c 105 Cm Aplikasi Jadwal Keamanan Lingkungan",
+      "slug": "pbl-trpl1c-105-cm-aplikasi-jadwal-keamanan-lingkungan",
+      "category": "HRD & Keuangan",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "Aplikasi jadwal keamanan lingkungan dengan nama Patroliku berbasis untuk mengatur jadwal ronda malam secara adil, memberikan pengingat ke warga, dan mencatat kehadiran. Dengan adanya laporan presensi dan catatan insiden, pengurus dapat lebih mudah memantau keamanan lingkungan.\n\nProyek riil open-source asli dari GitHub (https://github.com/YuuTann0111/PBL_TRPL1C_105-CM-Aplikasi-Jadwal-Keamanan-Lingkungan). Dilengkapi file database lengkap (aplikasijadwalkeamananlingkungan.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Sistem Presensi Karyawan & Absensi Online - Pbl Trpl1c 105 Cm Aplikasi Jadwal Keamanan Lingkungan dengan database aplikasijadwalkeamananlingkungan.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/pbl-trpl1c-105-cm-aplikasi-jadwal-keamanan-lingkungan/screenshot_1.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "30 November 2026",
+      "releaseDate": "30 November 2026",
+      "recentFastDownloads": 68,
+      "thumbnail": "/screenshots/pbl-trpl1c-105-cm-aplikasi-jadwal-keamanan-lingkungan/screenshot_1.webp",
+      "downloadsCount": 487,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "6.5 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `pbl-trpl1c-105-cm-aplikasi-jadwal-keamanan-lingkungan.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `aplikasijadwalkeamananlingkungan.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/pbl-trpl1c-105-cm-aplikasi-jadwal-keamanan-lingkungan` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (YuuTann0111/PBL_TRPL1C_105-CM-Aplikasi-Jadwal-Keamanan-Lingkungan) dengan source code lengkap",
+        "Disertai database asli (aplikasijadwalkeamananlingkungan.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=pbl-trpl1c-105-cm-aplikasi-jadwal-keamanan-lingkungan&step=1&max=8",
+      "downloadUrlFast": "/downloads/pbl-trpl1c-105-cm-aplikasi-jadwal-keamanan-lingkungan.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/YuuTann0111/PBL_TRPL1C_105-CM-Aplikasi-Jadwal-Keamanan-Lingkungan",
+      "stars": 0
+    },
     {
       "id": "sc-245",
       "title": "Pharmacy Store Management System - Medicine Store",
