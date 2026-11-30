@@ -1,0 +1,41 @@
+PANDUAN — TOKOKITA (Toko Online UMKM)
+=============================================
+Website toko online "TokoKita" — PROTOTYPE CONTOH.
+Source code gratis by LocaGo Creative (locagocreative.my.id).
+
+CATATAN PENTING — INI CONTOH KASAR
+----------------------------------
+Nama toko, produk, harga, alamat, dan nomor WhatsApp di file ini
+semuanya CONTOH (placeholder) supaya websitenya langsung bisa dilihat
+dan dicoba. Ganti semuanya dengan data usahamu sendiri mengikuti
+panduan di bawah. Kalau website ini dibuatkan untukmu oleh LocaGo
+Creative, tim kami yang akan merapikannya sesuai maumu.
+
+CARA MEMBUKA
+------------
+1. Double-click file index.html — website langsung terbuka di browser.
+   (Tidak perlu install apa pun.)
+2. Atau upload file index.html ke hosting statis apa pun
+   (Netlify, Vercel, GitHub Pages, Niagahoster, dll).
+
+FITUR
+-----
+- Katalog 12 produk contoh (fashion, snack & minuman, rumah tangga) dengan filter kategori
+- Keranjang belanja: tambah/kurangi jumlah, hitung subtotal & ongkir otomatis (gratis jika order >= Rp200.000)
+- Checkout langsung ke WhatsApp (pesanan terformat otomatis)
+- Testimoni & info lokasi toko
+
+CARA MENYESUAIKAN (edit file index.html dengan Notepad / VS Code)
+-----------------------------------------------------------------
+- Nama toko & nomor WhatsApp : cari WA_NUMBER = "62895336377648" di bagian bawah file, ganti dengan nomor WA kamu (format: 62 + nomor).
+- Harga & nama produk : cari bagian const MENU = [ ... ] lalu ubah name, price, desc, dan img (URL gambar).
+- Kategori produk : cari bagian const CATS = [ ... ].
+- Alamat & jam buka : cari bagian "Lokasi & Jam Buka" di HTML.
+- Warna tema : cari tailwind.config di <head> (warna hijau emerald).
+
+CATATAN
+-------
+- Gambar memakai URL Unsplash — butuh internet saat pertama dibuka.
+- Semua data keranjang hanya tersimpan di browser pengunjung.
+- Bebas dipakai & dimodifikasi untuk usahamu. Dilarang dijual kembali
+  sebagai produk berbayar tanpa izin LocaGo Creative.

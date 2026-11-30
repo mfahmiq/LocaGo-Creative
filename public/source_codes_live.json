@@ -1,7 +1,58 @@
 {
  "updatedAt": "30 November 2026",
- "total": 181,
+ "total": 182,
  "items": [
+  {
+   "id": "sc-239",
+   "title": "TokoKita — Toko Online Serba Ada",
+   "slug": "toko-online-endatookthis",
+   "category": "Website AI Studio",
+   "techStack": [
+    "HTML",
+    "Tailwind CSS",
+    "JavaScript"
+   ],
+   "description": "Website Katalog 12 produk contoh (fashion, snack & minuman, rumah tangga: kaos premium, sneakers, kopi gula aren, kue kering, lampu meja, sofa & lainnya) dengan filter kategori, keranjang belanja berisi subtotal, ongkir otomatis (gratis order ≥ Rp200.000), dan checkout terformat otomatis ke WhatsApp.\n\nLihat demo live di /ai-studio/toko-online-endatookthis/ — download ZIP, ekstrak, lalu buka index.html atau upload ke hosting statis apa pun. Panduan penyesuaian (ganti nama, nomor WA, harga, layanan) ada di PANDUAN.txt di dalam ZIP.",
+   "shortDesc": "Toko online serba ada: fashion, snack & minuman, rumah tangga — keranjang, ongkir otomatis, pesan via WhatsApp.",
+   "howItWorks": "Website statis satu file HTML (Tailwind CSS + JavaScript). Filter kategori, keranjang belanja, dan perhitungan ongkir berjalan sepenuhnya di browser pengunjung; pesanan dikirim terformat otomatis ke WhatsApp pemilik toko.",
+   "requirements": "Browser modern apa pun. Tidak perlu server, database, atau instalasi — cukup buka index.html.",
+   "screenshots": [
+    "/screenshots/toko-online-endatookthis/screenshot_1.webp"
+   ],
+   "defaultCredentials": [],
+   "updatedAt": "30 November 2026",
+   "releaseDate": "30 November 2026",
+   "recentFastDownloads": 0,
+   "thumbnail": "/screenshots/toko-online-endatookthis/screenshot_1.webp",
+   "downloadsCount": 0,
+   "rating": 4.9,
+   "isPopular": true,
+   "isFree": true,
+   "hasDatabase": false,
+   "databaseType": "",
+   "fileSize": "8 KB",
+   "tutorialSteps": [
+    "Download berkas `toko-online-endatookthis.zip` dari tombol download.",
+    "Ekstrak berkas ZIP ke folder di komputermu.",
+    "Buka file `index.html` dengan double-click — website langsung tampil di browser.",
+    "Untuk online: upload file `index.html` ke hosting statis (Netlify, Vercel, GitHub Pages, atau hosting apa pun).",
+    "Sesuaikan nama, nomor WhatsApp, harga, dan konten mengikuti `PANDUAN.txt` di dalam ZIP."
+   ],
+   "keyFeatures": [
+    "Katalog 12 produk contoh + filter kategori",
+    "Keranjang belanja (tambah/kurangi jumlah)",
+    "Ongkir otomatis — gratis order ≥ Rp200.000",
+    "Checkout terformat otomatis via WhatsApp",
+    "Testimoni & info lokasi toko"
+   ],
+   "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=toko-online-endatookthis&step=1&max=8",
+   "downloadUrlFast": "/downloads/toko-online-endatookthis.zip",
+   "driveUrl": "",
+   "githubRepo": "",
+   "stars": 0,
+   "zipBytes": 7961,
+   "demoUrl": "/ai-studio/toko-online-endatookthis/"
+  },
   {
    "id": "sc-238",
    "title": "Cakra Mandiri — Website Company Profile Mobile-First",
