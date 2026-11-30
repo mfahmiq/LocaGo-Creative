@@ -1,0 +1,33 @@
+PANDUAN — TAMANASRI (Kalkulator Biaya Online)
+=============================================
+Website kalkulator biaya online "TamanAsri".
+Source code gratis by LocaGo Creative (locagocreative.my.id).
+
+CARA MEMBUKA
+------------
+1. Double-click file index.html — website langsung terbuka di browser.
+   (Tidak perlu install apa pun.)
+2. Atau upload file index.html ke hosting statis apa pun
+   (Netlify, Vercel, GitHub Pages, Niagahoster, dll).
+
+FITUR
+-----
+- Kalkulator estimasi: paket taman × luas × perawatan
+- Slider luas taman 10–200 m²
+- 4 paket taman (Minimalis, Tropis, Kering Zen, Rooftop) dengan harga per m²
+- Perawatan 3 bulan (+Rp15.000/m²)
+- Survei lokasi & desain gratis, konsultasi via WhatsApp
+
+CARA MENYESUAIKAN (edit file index.html dengan Notepad / VS Code)
+-----------------------------------------------------------------
+- Nama jasa & nomor WhatsApp : cari WA_NUMBER = "6281234567937" di bagian bawah file, ganti dengan nomor WA kamu (format: 62 + nomor).
+- Harga paket & perawatan : cari bagian const FIELDS = [ ... ] lalu ubah price (paket per m²) dan 15000 (harga perawatan per m²).
+- Alamat & jam buka : cari bagian "Lokasi & Jam Buka" di HTML.
+- Warna tema : cari tailwind.config di <head> (warna hijau).
+
+CATATAN
+-------
+- Gambar memakai URL Unsplash — butuh internet saat pertama dibuka.
+- Semua data keranjang/booking hanya tersimpan di browser pengunjung.
+- Bebas dipakai & dimodifikasi untuk usahamu. Dilarang dijual kembali
+  sebagai produk berbayar tanpa izin LocaGo Creative.

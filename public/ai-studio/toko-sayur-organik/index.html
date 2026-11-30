@@ -1,0 +1,227 @@
+<!-- Source Code Gratis by LocaGo Creative (locagocreative.my.id) -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SayurSegar — Toko Sayur Organik | Jakarta</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { serif: ['"Playfair Display"','serif'], sans: ['Poppins','sans-serif'] }, colors: { brand: {900:'#14532d',800:'#166534',700:'#15803d',cream:'#f0fdf4',gold:'#f59e0b'} } } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .menu-card{transition:transform .25s ease, box-shadow .25s ease}
+  .menu-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
+  .toast{transition:opacity .3s ease, transform .3s ease}
+  .tab-active{background:#15803d!important;color:#fff!important}
+</style>
+</head>
+<body class="font-sans bg-stone-50 text-stone-900">
+<header class="sticky top-0 z-50 text-white shadow-lg" style="background:#15803d">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2"><span class="text-2xl">🥬</span><span class="font-serif font-bold text-xl tracking-wide">SayurSegar</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#produk" class="hover:opacity-80">Produk</a>
+      <a href="#tentang" class="hover:opacity-80">Tentang</a>
+      <a href="#testimoni" class="hover:opacity-80">Testimoni</a>
+      <a href="#lokasi" class="hover:opacity-80">Lokasi</a>
+    </nav>
+    <button onclick="toggleCart(true)" class="relative bg-white font-semibold px-4 py-2 rounded-full text-sm hover:bg-stone-100" style="color:#15803d">
+      🛒 Keranjang <span id="cartCount" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
+    </button>
+  </div>
+</header>
+<section class="relative h-[520px] md:h-[600px] overflow-hidden" style="background:#15803d">
+  <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1600&q=80" alt="SayurSegar" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
+  <div class="relative max-w-6xl mx-auto px-4 h-full flex flex-col justify-center text-white">
+    <span class="bg-white text-xs font-bold px-3 py-1 rounded-full w-max mb-4" style="color:#15803d">★ 4.9 — 2.100+ ulasan pelanggan</span>
+    <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight max-w-xl">Sayur Organik Segar,<br>Langsung dari <span class='text-green-300'>Kebun Petani</span>.</h1>
+    <p class="mt-4 text-base md:text-lg text-white/85 max-w-lg">Sayur & buah organik tanpa pestisida — dipetik pagi, sampai di rumahmu siang. Sehat untuk keluarga, adil untuk petani.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="#produk" class="bg-white font-semibold px-6 py-3 rounded-full hover:bg-stone-100" style="color:#15803d">Lihat Produk &amp; Pesan</a>
+      <a href="#lokasi" class="border-2 border-white/70 px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-stone-900">Jam Buka &amp; Lokasi</a>
+    </div>
+    <div class="mt-8 flex gap-6 text-sm text-white/80"><span>🕖 Buka 06.00 – 20.00 WIB</span><span>📍 Jakarta</span><span>🛵 Gratis ongkir ≥ Rp150rb</span></div>
+  </div>
+</section>
+<section class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🥬</div><h3 class="font-semibold mt-2">100% Organik</h3><p class="text-sm text-stone-500 mt-1">Tanpa pestisida & pengawet</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🚜</div><h3 class="font-semibold mt-2">Langsung dari Petani</h3><p class="text-sm text-stone-500 mt-1">40+ petani mitra</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🌱</div><h3 class="font-semibold mt-2">Dipetik Pagi Hari</h3><p class="text-sm text-stone-500 mt-1">Segar sampai di rumahmu</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🛵</div><h3 class="font-semibold mt-2">Antar di Hari yang Sama</h3><p class="text-sm text-stone-500 mt-1">Area Jabodetabek</p></div>
+</section>
+<section id="produk" class="max-w-6xl mx-auto px-4 py-8">
+  <h2 class="font-serif text-3xl md:text-4xl font-bold text-center">Sayur & Buah Organik</h2>
+  <p class="text-center text-stone-500 mt-2">Klik <b>+ Tambah</b> untuk masuk keranjang. Harga per kemasan, sayur dipetik pagi hari.</p>
+  <div class="flex justify-center gap-2 mt-6 flex-wrap" id="tabBar"></div>
+  <div id="menuGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"></div>
+</section>
+<section id="tentang" class="text-white py-14 mt-8" style="background:#15803d">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&q=80" alt="Tentang SayurSegar" class="rounded-3xl shadow-2xl w-full h-72 object-cover">
+    <div>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold">Dari Kebun Petani Langsung ke Dapurmu</h2>
+      <p class="mt-4 text-white/80 leading-relaxed">SayurSegar berdiri 2020 di Jakarta, bekerja sama dengan 40+ petani organik di Bogor dan Lembang. Sayur dipetik subuh, disortir, dan diantar di hari yang sama — tanpa pestisida, tanpa pengawet. 2.100+ keluarga sudah berlangganan sayur segar dari kami setiap minggu.</p>
+      <ul class="mt-5 space-y-2 text-white/85"><li>✔ 100% organik, tanpa pestisida & pengawet</li><li>✔ Dipetik pagi, diantar di hari yang sama</li><li>✔ Harga adil untuk petani lokal</li></ul>
+    </div>
+  </div>
+</section>
+<section id="testimoni" class="max-w-6xl mx-auto px-4 py-14">
+  <h2 class="font-serif text-3xl md:text-4xl font-bold text-center">Kata Mereka</h2>
+  <div class="grid md:grid-cols-3 gap-5 mt-8"><div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Sayurnya segar banget, bayamnya masih kaku dan hijau. Pesan pagi, siang sudah sampai."</p><p class="mt-4 font-semibold">— Ibu Ratna, Jakarta</p></div>
+<div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Paket sayur sopnya lengkap dan praktis, tinggal masak. Langganan tiap minggu sekarang."</p><p class="mt-4 font-semibold">— Dewi, Tangerang</p></div>
+<div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Alpukatnya matang sempurna, manis dan tidak pahit. Harga bersahabat untuk organik."</p><p class="mt-4 font-semibold">— Pak Budi, Bekasi</p></div></div>
+</section>
+<section id="lokasi" class="max-w-6xl mx-auto px-4 pb-14 grid md:grid-cols-2 gap-6">
+  <div class="bg-white rounded-3xl p-7 shadow">
+    <h3 class="font-serif text-2xl font-bold">📍 Lokasi &amp; Jam Buka</h3>
+    <p class="mt-3 text-stone-600">Jl. Raya Bogor KM 18, Jakarta Timur 13750<br>(Dekat Pasar Induk Kramat Jati)</p>
+    <table class="mt-4 w-full text-sm">
+      <tr class="border-b"><td class="py-2 font-medium">Senin – Jumat</td><td class="py-2 text-right">06.00 – 20.00 WIB</td></tr>
+      <tr class="border-b"><td class="py-2 font-medium">Sabtu – Minggu</td><td class="py-2 text-right">06.00 – 18.00 WIB</td></tr>
+    </table>
+    <p class="mt-4 text-sm text-stone-500">📞 0812-3456-7938 &nbsp;•&nbsp; 📸 @sayursegar.jkt</p>
+  </div>
+  <div class="text-white rounded-3xl p-7 shadow" style="background:#15803d">
+    <h3 class="font-serif text-2xl font-bold">Pesan Sekarang</h3>
+    <p class="mt-3 text-white/80 text-sm">Isi keranjang dari katalog di atas, lalu checkout lewat WhatsApp. Gratis ongkir order ≥ Rp150.000 se-Jabodetabek, antar di hari yang sama.</p>
+    <button onclick="toggleCart(true)" class="mt-5 bg-white font-semibold px-6 py-3 rounded-full hover:bg-stone-100" style="color:#15803d">Lihat Keranjang Saya</button>
+  </div>
+</section>
+<footer class="text-white/70 text-center py-6 text-sm" style="background:#1c1917">
+  © 2026 SayurSegar • Source Code Gratis by LocaGo Creative (locagocreative.my.id)
+</footer>
+<div id="cartOverlay" onclick="toggleCart(false)" class="fixed inset-0 bg-black/50 z-[60] hidden"></div>
+<aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-[70] shadow-2xl translate-x-full transition-transform duration-300 flex flex-col">
+  <div class="flex items-center justify-between px-5 py-4 border-b">
+    <h3 class="font-serif text-xl font-bold">🛒 Keranjang Pesanan</h3>
+    <button onclick="toggleCart(false)" class="text-2xl leading-none px-2" aria-label="Tutup">×</button>
+  </div>
+  <div id="cartItems" class="flex-1 overflow-y-auto px-5 py-4 space-y-3"></div>
+  <div class="border-t px-5 py-4 space-y-3">
+    <label class="block text-sm font-medium">Nama Pemesan
+      <input id="buyerName" type="text" placeholder="cth: Budi Santoso" class="mt-1 w-full border rounded-lg px-3 py-2 text-sm">
+    </label>
+    <label class="block text-sm font-medium">Catatan / Alamat Antar (opsional)
+      <input id="buyerNote" type="text" placeholder="cth: ukuran 42, antar ke Jl. ..." class="mt-1 w-full border rounded-lg px-3 py-2 text-sm">
+    </label>
+    <div class="flex justify-between font-semibold"><span>Subtotal</span><span id="cartSubtotal">Rp0</span></div>
+    <div class="flex justify-between text-sm text-stone-500"><span>Ongkir</span><span id="cartOngkir">Rp0</span></div>
+    <div class="flex justify-between font-bold text-lg"><span>Total</span><span id="cartTotal">Rp0</span></div>
+    <button onclick="checkoutWA()" class="w-full bg-green-600 text-white font-semibold py-3 rounded-full hover:bg-green-700">✅ Pesan via WhatsApp</button>
+    <button onclick="clearCart()" class="w-full text-sm text-red-600 py-1 hover:underline">Kosongkan keranjang</button>
+  </div>
+</aside>
+<div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 text-white text-sm font-medium px-5 py-3 rounded-full shadow-xl z-[80] pointer-events-none" style="background:#15803d">Ditambahkan ke keranjang</div>
+<script>
+const WA_NUMBER = "6281234567938";
+const FREE_SHIP_MIN = 150000;
+const SHIP_COST = 10000;
+const MENU = [{"id": 1, "name": "Sayur Bayam Organik 1 ikat", "cat": "sayur", "price": 12000, "desc": "Bayam organik segar, daun hijau lebar, dipetik pagi hari.", "img": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?w=600&q=80"}, {"id": 2, "name": "Wortel Organik 500g", "cat": "sayur", "price": 15000, "desc": "Wortel organik manis, cocok untuk sup, tumis & jus.", "img": "https://images.unsplash.com/photo-1463320726281-696a485928c7?w=600&q=80"}, {"id": 3, "name": "Brokoli Organik 500g", "cat": "sayur", "price": 25000, "desc": "Brokoli organik padat & hijau segar, kaya vitamin C.", "img": "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=600&q=80", "tag": "Best Seller"}, {"id": 4, "name": "Tomat Cherry Organik 500g", "cat": "sayur", "price": 20000, "desc": "Tomat cherry organik manis segar, cocok untuk salad & camilan.", "img": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80"}, {"id": 5, "name": "Pakcoy Organik 500g", "cat": "sayur", "price": 14000, "desc": "Pakcoy organik renyah, cocok untuk tumis & mie ayam.", "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80"}, {"id": 6, "name": "Kentang Organik 1kg", "cat": "sayur", "price": 22000, "desc": "Kentang organik pulen, cocok untuk sup, perkedel & kentang goreng.", "img": "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600&q=80"}, {"id": 7, "name": "Bawang Merah Organik 500g", "cat": "bumbu", "price": 18000, "desc": "Bawang merah organik kering & wangi, bumbu wajib dapur.", "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80"}, {"id": 8, "name": "Cabai Merah Organik 250g", "cat": "bumbu", "price": 16000, "desc": "Cabai merah organik pedas segar, cocok untuk sambal & tumisan.", "img": "https://images.unsplash.com/photo-1558693168-c370615b54e0?w=600&q=80"}, {"id": 9, "name": "Selada Organik 250g", "cat": "sayur", "price": 13000, "desc": "Selada organik renyah segar, cocok untuk salad & burger.", "img": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600&q=80"}, {"id": 10, "name": "Labu Siam Organik 1kg", "cat": "sayur", "price": 10000, "desc": "Labu siam organik muda & empuk, cocok untuk sayur lodeh & tumis.", "img": "https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=600&q=80"}, {"id": 11, "name": "Paket Sayur Sop Organik", "cat": "paket", "price": 35000, "desc": "Paket lengkap sayur sop: wortel, kentang, buncis & seledri, tinggal masak.", "img": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80", "tag": "Best Seller"}, {"id": 12, "name": "Buah Alpukat Organik 1kg", "cat": "buah", "price": 45000, "desc": "Alpukat organik matang sempurna, daging tebal & lembut.", "img": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=600&q=80", "tag": "Premium"}];
+const CATS = [["semua", "Semua"], ["sayur", "🥬 Sayuran"], ["buah", "🍎 Buah"], ["bumbu", "🌶️ Bumbu"], ["paket", "📦 Paket"]];
+const fmt = n => "Rp" + n.toLocaleString("id-ID");
+let cart = {};
+let currentCat = "semua";
+function renderTabs(){
+  document.getElementById("tabBar").innerHTML = CATS.map(c =>
+    `<button data-cat="${c[0]}" onclick="filterMenu('${c[0]}',this)" class="tab-btn px-5 py-2 rounded-full bg-white shadow text-sm font-semibold ${c[0]==='semua'?'tab-active':''}">${c[1]}</button>`).join("");
+}
+function renderMenu(){
+  const grid = document.getElementById("menuGrid");
+  const list = MENU.filter(m => currentCat==="semua" || m.cat===currentCat);
+  grid.innerHTML = list.map(m => `
+    <article class="menu-card bg-white rounded-3xl overflow-hidden shadow">
+      <div class="relative bg-stone-200">
+        <img src="${m.img}" alt="${m.name}" class="w-full h-44 object-cover" loading="lazy">
+        ${m.tag ? `<span class="absolute top-3 left-3 bg-amber-400 text-stone-900 text-xs font-bold px-2 py-1 rounded-full">${m.tag}</span>` : ""}
+      </div>
+      <div class="p-5">
+        <h3 class="font-semibold text-lg">${m.name}</h3>
+        <p class="text-sm text-stone-500 mt-1">${m.desc}</p>
+        <div class="flex items-center justify-between mt-4">
+          <span class="font-bold text-lg">${fmt(m.price)}</span>
+          <button onclick="addToCart(${m.id})" class="text-white text-sm font-semibold px-4 py-2 rounded-full hover:opacity-90" style="background:#15803d">+ Tambah</button>
+        </div>
+      </div>
+    </article>`).join("");
+}
+function filterMenu(cat, btn){
+  currentCat = cat;
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("tab-active"));
+  btn.classList.add("tab-active");
+  renderMenu();
+}
+function addToCart(id){ cart[id] = (cart[id]||0) + 1; updateCartUI(); const m = MENU.find(x=>x.id===id); showToast(m.name + " ditambahkan ke keranjang"); }
+function changeQty(id, delta){ cart[id] = (cart[id]||0) + delta; if (cart[id] <= 0) delete cart[id]; updateCartUI(); }
+function clearCart(){ cart = {}; updateCartUI(); showToast("Keranjang dikosongkan"); }
+function cartTotals(){
+  let sub = 0, count = 0;
+  for (const [id, qty] of Object.entries(cart)){ const m = MENU.find(x=>x.id===+id); sub += m.price * qty; count += qty; }
+  const ongkir = sub === 0 ? 0 : (sub >= FREE_SHIP_MIN ? 0 : SHIP_COST);
+  return { sub, ongkir, total: sub + ongkir, count };
+}
+function updateCartUI(){
+  const t = cartTotals();
+  document.getElementById("cartCount").textContent = t.count;
+  document.getElementById("cartSubtotal").textContent = fmt(t.sub);
+  document.getElementById("cartOngkir").textContent = t.ongkir === 0 ? (t.sub ? "Gratis" : fmt(0)) : fmt(t.ongkir);
+  document.getElementById("cartTotal").textContent = fmt(t.total);
+  const box = document.getElementById("cartItems");
+  if (t.count === 0){ box.innerHTML = `<p class="text-center text-stone-400 py-10">Keranjang masih kosong.<br>Pilih produk favoritmu di atas</p>`; return; }
+  box.innerHTML = Object.entries(cart).map(([id, qty]) => {
+    const m = MENU.find(x=>x.id===+id);
+    return `<div class="flex items-center gap-3 bg-stone-100 rounded-xl p-3">
+      <img src="${m.img}" alt="${m.name}" class="w-14 h-14 object-cover rounded-lg bg-stone-200">
+      <div class="flex-1"><p class="font-semibold text-sm">${m.name}</p><p class="text-xs text-stone-500">${fmt(m.price)} × ${qty}</p></div>
+      <div class="flex items-center gap-2">
+        <button onclick="changeQty(${m.id},-1)" class="w-7 h-7 rounded-full bg-white shadow font-bold" aria-label="Kurangi">−</button>
+        <span class="font-semibold w-4 text-center">${qty}</span>
+        <button onclick="changeQty(${m.id},1)" class="w-7 h-7 rounded-full bg-white shadow font-bold" aria-label="Tambah">+</button>
+      </div>
+      <span class="font-bold text-sm w-20 text-right">${fmt(m.price*qty)}</span>
+    </div>`;
+  }).join("") + (t.sub >= FREE_SHIP_MIN ? `<p class="text-green-700 text-sm font-medium">🎉 Selamat! Ongkir GRATIS (order ≥ ${fmt(FREE_SHIP_MIN)})</p>` : `<p class="text-sm text-stone-500">Tambah ${fmt(FREE_SHIP_MIN - t.sub)} lagi untuk gratis ongkir.</p>`);
+}
+function toggleCart(open){
+  document.getElementById("cartDrawer").style.transform = open ? "translateX(0)" : "translateX(100%)";
+  document.getElementById("cartOverlay").classList.toggle("hidden", !open);
+}
+let toastTimer;
+function showToast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.opacity = "1"; el.style.transform = "translate(-50%, 0)";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>{ el.style.opacity = "0"; el.style.transform = "translate(-50%, 1rem)"; }, 2200);
+}
+function checkoutWA(){
+  const t = cartTotals();
+  if (t.count === 0){ showToast("Keranjang masih kosong — pilih produk dulu"); return; }
+  const name = document.getElementById("buyerName").value.trim() || "Pelanggan";
+  const note = document.getElementById("buyerNote").value.trim();
+  const lines = Object.entries(cart).map(([id, qty]) => {
+    const m = MENU.find(x=>x.id===+id);
+    return `• ${m.name} × ${qty} — ${fmt(m.price*qty)}`;
+  });
+  const msg = `Halo SayurSegar! Saya ${name}, mau pesan:
+
+${lines.join(String.fromCharCode(10))}
+
+Subtotal: ${fmt(t.sub)}
+Ongkir: ${t.ongkir === 0 ? "Gratis" : fmt(t.ongkir)}
+Total: ${fmt(t.total)}${note ? `
+
+Catatan: ${note}` : ""}
+
+Terima kasih!`;
+  window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+}
+renderTabs();
+renderMenu();
+updateCartUI();
+</script>
+</body>
+</html>
