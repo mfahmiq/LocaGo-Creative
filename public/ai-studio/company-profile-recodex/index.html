@@ -1,0 +1,341 @@
+<!-- Prototype company profile mobile-first untuk @recodex.co.id — Source Code Gratis by LocaGo Creative (locagocreative.my.id) -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cakra Mandiri — Company Profile | Solusi Bisnis Terpadu</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { display: ['Archivo','sans-serif'], sans: ['Poppins','sans-serif'] }, colors: { biz: { 900:'#0B2447', 800:'#123C69', 700:'#1D4E89', accent:'#0EA5E9', sky:'#E0F2FE', cream:'#F0F9FF' } } } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .svc-card{transition:transform .25s ease, box-shadow .25s ease}
+  .svc-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(11,36,71,.18)}
+  .svc-card.selected{outline:3px solid #0EA5E9;outline-offset:2px}
+  .pf-card{transition:transform .25s ease, box-shadow .25s ease}
+  .pf-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(11,36,71,.18)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-item.open .faq-a{max-height:200px}
+  .faq-item.open .faq-chev{transform:rotate(180deg)}
+  .faq-chev{transition:transform .3s ease}
+  .toast{transition:opacity .3s ease, transform .3s ease}
+  .hero-img{object-position:center 30%}
+  .filter-btn.active{background:#0B2447;color:#fff}
+</style>
+</head>
+<body class="font-sans bg-biz-cream text-biz-900">
+<header class="sticky top-0 z-50 bg-biz-900/95 backdrop-blur text-white shadow-lg">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2">
+      <span class="w-9 h-9 rounded-xl bg-biz-accent flex items-center justify-center font-display font-black text-lg">C</span>
+      <span class="font-display font-black text-base md:text-xl tracking-wide whitespace-nowrap">CAKRA MANDIRI</span>
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#tentang" class="hover:text-biz-accent">Tentang</a>
+      <a href="#layanan" class="hover:text-biz-accent">Layanan</a>
+      <a href="#portofolio" class="hover:text-biz-accent">Portofolio</a>
+      <a href="#proses" class="hover:text-biz-accent">Proses</a>
+      <a href="#testimoni" class="hover:text-biz-accent">Testimoni</a>
+      <a href="#faq" class="hover:text-biz-accent">FAQ</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#konsultasi" class="bg-biz-accent text-white font-semibold px-4 py-2 rounded-full text-sm hover:opacity-90">Konsultasi Gratis</a>
+      <button id="menuBtn" onclick="toggleMenu()" class="md:hidden px-2 py-1 text-2xl leading-none" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-biz-800 px-4 pb-4 pt-1 text-sm font-medium space-y-1">
+    <a href="#tentang" onclick="toggleMenu()" class="block py-2 border-b border-white/10">Tentang</a>
+    <a href="#layanan" onclick="toggleMenu()" class="block py-2 border-b border-white/10">Layanan</a>
+    <a href="#portofolio" onclick="toggleMenu()" class="block py-2 border-b border-white/10">Portofolio</a>
+    <a href="#proses" onclick="toggleMenu()" class="block py-2 border-b border-white/10">Proses</a>
+    <a href="#testimoni" onclick="toggleMenu()" class="block py-2 border-b border-white/10">Testimoni</a>
+    <a href="#faq" onclick="toggleMenu()" class="block py-2">FAQ</a>
+  </nav>
+</header>
+<section class="relative min-h-[600px] md:h-[620px] py-12 md:py-0 overflow-hidden">
+  <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80" alt="Kantor Cakra Mandiri" class="hero-img absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-biz-900/95 via-biz-900/70 to-biz-900/20"></div>
+  <div class="relative max-w-6xl mx-auto px-4 h-full flex flex-col justify-center text-white">
+    <span class="bg-biz-accent text-white text-xs font-bold px-3 py-1 rounded-full w-max mb-4">★ 4.9 di Google Maps • Sejak 2014</span>
+    <h1 class="font-display text-4xl md:text-6xl font-black leading-tight max-w-2xl">Mitra Terpercaya untuk Pertumbuhan Bisnismu.</h1>
+    <p class="mt-4 text-base md:text-lg text-white/85 max-w-lg">Konsultasi bisnis, digital marketing, dan branding — dikerjakan tim berpengalaman, hasilnya terukur, dan semua bisa kamu pantau dari HP.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="#konsultasi" class="bg-biz-accent text-white font-semibold px-6 py-3 rounded-full hover:opacity-90">Minta Konsultasi Gratis</a>
+      <a href="#portofolio" class="border-2 border-white/70 px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-biz-900">Lihat Portofolio</a>
+    </div>
+    <div class="mt-8 flex flex-wrap gap-6 text-sm text-white/80">
+      <span>🕘 Senin – Jumat 09.00 – 18.00 WIB</span><span>📍 Jakarta Selatan</span><span>💬 Balas &lt; 1×24 jam</span>
+    </div>
+  </div>
+</section>
+<section class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+  <div class="bg-white rounded-2xl p-5 shadow text-center"><p class="font-display font-black text-3xl text-biz-accent"><span class="stat-num" data-target="120">0</span>+</p><h3 class="font-semibold mt-1 text-sm">Proyek Selesai</h3></div>
+  <div class="bg-white rounded-2xl p-5 shadow text-center"><p class="font-display font-black text-3xl text-biz-accent"><span class="stat-num" data-target="98">0</span>%</p><h3 class="font-semibold mt-1 text-sm">Klien Puas</h3></div>
+  <div class="bg-white rounded-2xl p-5 shadow text-center"><p class="font-display font-black text-3xl text-biz-accent"><span class="stat-num" data-target="12">0</span> thn</p><h3 class="font-semibold mt-1 text-sm">Pengalaman</h3></div>
+  <div class="bg-white rounded-2xl p-5 shadow text-center"><p class="font-display font-black text-3xl text-biz-accent">24/7</p><h3 class="font-semibold mt-1 text-sm">Dukungan</h3></div>
+</section>
+<section id="tentang" class="max-w-6xl mx-auto px-4 py-10">
+  <div class="grid md:grid-cols-2 gap-8 items-center">
+    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1000&q=80" alt="Tim Cakra Mandiri" class="rounded-3xl w-full h-72 md:h-96 object-cover shadow">
+    <div>
+      <span class="text-biz-accent font-bold text-sm tracking-widest">TENTANG KAMI</span>
+      <h2 class="font-display text-3xl md:text-4xl font-black mt-2">Tim Kecil yang Serius Membantu Bisnis Tumbuh.</h2>
+      <p class="text-stone-600 mt-4">Cakra Mandiri berdiri 2014 di Jakarta — bermula dari tiga orang yang percaya bisnis kecil pun berhak punya citra profesional. Hari ini kami membantu puluhan perusahaan, dari UMKM sampai korporat, dengan layanan yang transparan dan terukur.</p>
+      <ul class="mt-5 space-y-2 text-sm text-stone-600">
+        <li>✔ Tim in-house, bukan dilempar ke freelancer lepas</li>
+        <li>✔ Harga transparan di awal, tanpa biaya tersembunyi</li>
+        <li>✔ Laporan progres berkala — kamu selalu tahu posisi proyekmu</li>
+        <li>✔ Garansi revisi sampai kamu puas dengan hasilnya</li>
+      </ul>
+      <a href="#konsultasi" class="mt-6 inline-block bg-biz-900 text-white font-semibold px-6 py-3 rounded-full hover:bg-biz-800">Ceritakan Kebutuhanmu →</a>
+    </div>
+  </div>
+</section>
+<section id="layanan" class="bg-white py-14 mt-6">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-display text-3xl md:text-4xl font-black text-center">Layanan Kami</h2>
+    <p class="text-center text-stone-500 mt-2">Klik layanan untuk memilih — bisa pilih lebih dari satu, lalu lanjut ke form konsultasi. Harga? Minta penawaran via WhatsApp.</p>
+    <div id="svcGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"></div>
+    <div class="mt-6 bg-biz-cream rounded-2xl shadow p-5 flex flex-wrap items-center justify-between gap-3">
+      <p class="font-semibold"><span id="svcCount">0 layanan</span> dipilih</p>
+      <a href="#konsultasi" class="bg-biz-900 text-white font-semibold px-5 py-2 rounded-full hover:bg-biz-800">Lanjut ke Konsultasi →</a>
+    </div>
+  </div>
+</section>
+<section id="portofolio" class="max-w-6xl mx-auto px-4 py-14">
+  <h2 class="font-display text-3xl md:text-4xl font-black text-center">Portofolio Kami</h2>
+  <p class="text-center text-stone-500 mt-2">Contoh proyek yang pernah kami kerjakan untuk klien.</p>
+  <div class="flex flex-wrap justify-center gap-2 mt-6">
+    <button onclick="filterPf('semua', this)" class="filter-btn active px-4 py-2 rounded-full text-sm font-semibold bg-white shadow">Semua</button>
+    <button onclick="filterPf('branding', this)" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white shadow">Branding</button>
+    <button onclick="filterPf('digital', this)" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white shadow">Digital</button>
+    <button onclick="filterPf('event', this)" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white shadow">Event</button>
+  </div>
+  <div id="pfGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"></div>
+</section>
+<section id="proses" class="bg-biz-900 text-white py-14">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-display text-3xl md:text-4xl font-black text-center">Cara Kerja Kami</h2>
+    <p class="text-center text-white/70 mt-2">Empat langkah sederhana, tanpa ribet.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+      <div class="bg-biz-800 rounded-3xl p-6"><p class="font-display font-black text-4xl text-biz-accent">01</p><h3 class="font-bold text-lg mt-3">Konsultasi</h3><p class="text-sm text-white/70 mt-1">Ceritakan kebutuhanmu lewat WhatsApp atau form di bawah — gratis, tanpa kewajiban.</p></div>
+      <div class="bg-biz-800 rounded-3xl p-6"><p class="font-display font-black text-4xl text-biz-accent">02</p><h3 class="font-bold text-lg mt-3">Perencanaan</h3><p class="text-sm text-white/70 mt-1">Kami susun rencana kerja + penawaran harga yang transparan sebelum mulai.</p></div>
+      <div class="bg-biz-800 rounded-3xl p-6"><p class="font-display font-black text-4xl text-biz-accent">03</p><h3 class="font-bold text-lg mt-3">Pengerjaan</h3><p class="text-sm text-white/70 mt-1">Tim mengerjakan dengan laporan progres berkala — kamu bisa cek kapan saja.</p></div>
+      <div class="bg-biz-800 rounded-3xl p-6"><p class="font-display font-black text-4xl text-biz-accent">04</p><h3 class="font-bold text-lg mt-3">Serah Terima</h3><p class="text-sm text-white/70 mt-1">Hasil diserahkan lengkap dengan panduan, plus dukungan purna jual.</p></div>
+    </div>
+  </div>
+</section>
+<section id="testimoni" class="max-w-6xl mx-auto px-4 py-14">
+  <h2 class="font-display text-3xl md:text-4xl font-black text-center">Kata Mereka</h2>
+  <p class="text-center text-stone-500 mt-2 text-sm">(Testimoni contoh — ganti dengan testimoni asli klien, lihat PANDUAN.txt)</p>
+  <div class="grid md:grid-cols-3 gap-5 mt-8">
+    <div class="bg-white rounded-2xl p-6 shadow"><div class="text-biz-accent text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Prosesnya cepat dan komunikatif. Website company profile kami jadi dalam seminggu, tampilannya rapi di HP."</p><p class="mt-4 font-semibold">— Direktur, PT Maju Bersama</p></div>
+    <div class="bg-white rounded-2xl p-6 shadow"><div class="text-biz-accent text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Rebranding dari tim Cakra bikin brand kami jauh lebih dikenal. Recommended untuk UMKM yang mau naik kelas."</p><p class="mt-4 font-semibold">— Owner, Kopi Senja</p></div>
+    <div class="bg-white rounded-2xl p-6 shadow"><div class="text-biz-accent text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Kampanye digitalnya terukur — ada laporan tiap minggu, jadi kami tahu uang iklan kami lari ke mana."</p><p class="mt-4 font-semibold">— Marketing Manager, Klinik Sehat</p></div>
+  </div>
+</section>
+<section id="faq" class="max-w-4xl mx-auto px-4 pb-14">
+  <h2 class="font-display text-3xl md:text-4xl font-black text-center">Pertanyaan Umum</h2>
+  <div class="mt-8 space-y-3">
+    <div class="faq-item bg-white rounded-2xl shadow overflow-hidden">
+      <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-5 py-4 font-semibold text-left">Berapa lama pengerjaan company profile? <span class="faq-chev text-biz-accent">⌄</span></button>
+      <div class="faq-a px-5"><p class="pb-4 text-sm text-stone-600">Umumnya 3–5 hari kerja untuk company profile standar, tergantung kelengkapan materi (foto, teks, logo) dari klien.</p></div>
+    </div>
+    <div class="faq-item bg-white rounded-2xl shadow overflow-hidden">
+      <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-5 py-4 font-semibold text-left">Apakah bisa revisi setelah jadi? <span class="faq-chev text-biz-accent">⌄</span></button>
+      <div class="faq-a px-5"><p class="pb-4 text-sm text-stone-600">Bisa. Setiap proyek mendapat jatah revisi — kami revisi sampai kamu puas dengan hasilnya.</p></div>
+    </div>
+    <div class="faq-item bg-white rounded-2xl shadow overflow-hidden">
+      <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-5 py-4 font-semibold text-left">Bagaimana sistem pembayarannya? <span class="faq-chev text-biz-accent">⌄</span></button>
+      <div class="faq-a px-5"><p class="pb-4 text-sm text-stone-600">DP 50% di awal, pelunasan 50% setelah website selesai dan kamu setujui. Semua tercatat rapi di invoice.</p></div>
+    </div>
+    <div class="faq-item bg-white rounded-2xl shadow overflow-hidden">
+      <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-5 py-4 font-semibold text-left">Apakah melayani klien di luar kota? <span class="faq-chev text-biz-accent">⌄</span></button>
+      <div class="faq-a px-5"><p class="pb-4 text-sm text-stone-600">Ya, sebagian besar koordinasi kami lakukan online (WhatsApp / video call), jadi lokasi bukan kendala.</p></div>
+    </div>
+  </div>
+</section>
+<section id="konsultasi" class="max-w-6xl mx-auto px-4 pb-14">
+  <div class="grid md:grid-cols-5 gap-6">
+    <div class="md:col-span-3 bg-white rounded-3xl p-7 shadow">
+      <h2 class="font-display text-2xl md:text-3xl font-black">💬 Minta Konsultasi Gratis</h2>
+      <p class="text-sm text-stone-500 mt-1">Isi form, dapatkan kode konsultasi — tim kami akan menghubungimu via WhatsApp.</p>
+      <form id="consultForm" class="mt-6 space-y-4" onsubmit="submitConsult(event)">
+        <label class="block text-sm font-medium">Nama Kamu
+          <input id="csName" type="text" required placeholder="cth: Rizky Pratama" class="mt-1 w-full border rounded-lg px-3 py-2 text-sm">
+        </label>
+        <label class="block text-sm font-medium">Nomor WhatsApp
+          <input id="csWa" type="tel" required placeholder="cth: 081234567890" class="mt-1 w-full border rounded-lg px-3 py-2 text-sm">
+        </label>
+        <div>
+          <span class="block text-sm font-medium mb-2">Layanan yang dibutuhkan (bisa pilih lebih dari satu)</span>
+          <div id="svcPicker" class="space-y-2"></div>
+        </div>
+        <label class="block text-sm font-medium">Ceritakan kebutuhanmu (opsional)
+          <textarea id="csNote" rows="3" placeholder="cth: butuh company profile untuk perusahaan konsultan, ada 8 halaman" class="mt-1 w-full border rounded-lg px-3 py-2 text-sm"></textarea>
+        </label>
+        <button type="submit" class="w-full bg-biz-accent text-white font-bold py-3 rounded-full hover:opacity-90">✅ Kirim Permintaan Konsultasi</button>
+      </form>
+      <div id="consultResult" class="hidden mt-6 bg-green-50 border border-green-300 rounded-2xl p-5 text-center">
+        <p class="text-3xl">🎉</p>
+        <h3 class="font-bold text-lg mt-2">Permintaan Terkirim!</h3>
+        <p class="text-sm text-stone-600 mt-1">Kode konsultasi kamu:</p>
+        <p id="consultCode" class="font-display font-black text-3xl tracking-widest text-green-700 mt-1">CNS-000000</p>
+        <p id="consultSummary" class="text-sm text-stone-600 mt-2"></p>
+        <button id="waConfirmBtn" onclick="consultWA()" class="mt-4 bg-green-600 text-white font-semibold px-6 py-2 rounded-full hover:bg-green-700">Konfirmasi via WhatsApp</button>
+      </div>
+    </div>
+    <div class="md:col-span-2 space-y-6">
+      <div class="bg-biz-800 text-white rounded-3xl p-7 shadow">
+        <h3 class="font-display text-2xl font-black">📍 Lokasi &amp; Jam Buka</h3>
+        <p class="mt-3 text-white/80 text-sm">Jl. Sudirman Kav. 52-53, Jakarta Selatan 12190</p>
+        <table class="mt-4 w-full text-sm">
+          <tr class="border-b border-white/20"><td class="py-2 font-medium">Senin – Jumat</td><td class="py-2 text-right">09.00 – 18.00 WIB</td></tr>
+          <tr><td class="py-2 font-medium">Sabtu</td><td class="py-2 text-right">09.00 – 14.00 WIB</td></tr>
+        </table>
+        <p class="mt-4 text-sm text-white/70">📞 0812-3456-7941 (contoh — ganti di PANDUAN.txt)</p>
+        <a href="https://wa.me/6281234567941" target="_blank" class="mt-4 inline-block bg-green-600 text-white font-semibold px-5 py-2 rounded-full text-sm hover:bg-green-700">💬 Chat WhatsApp</a>
+      </div>
+      <div class="bg-white rounded-3xl p-7 shadow">
+        <h3 class="font-display text-xl font-black">💡 Kenapa Cakra Mandiri?</h3>
+        <ul class="mt-3 space-y-2 text-sm text-stone-600">
+          <li>✔ Harga transparan sejak penawaran pertama</li>
+          <li>✔ Revisi sampai puas, tanpa biaya tersembunyi</li>
+          <li>✔ Desain mobile-first — nyaman dibuka dari HP</li>
+          <li>✔ Laporan progres berkala selama pengerjaan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="bg-biz-900 text-white/70 text-center py-6 text-sm">
+  © 2026 Cakra Mandiri • Source Code Gratis by LocaGo Creative (locagocreative.my.id)
+</footer>
+<a href="https://wa.me/6281234567941" target="_blank" class="fixed bottom-5 right-5 z-[70] bg-green-600 text-white font-semibold px-5 py-3 rounded-full shadow-xl hover:bg-green-700 text-sm">💬 Chat WA</a>
+<div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 bg-biz-900 text-white text-sm font-medium px-5 py-3 rounded-full shadow-xl z-[80] pointer-events-none">OK</div>
+<script>
+const WA_NUMBER = "6281234567941";
+const SERVICES = [
+  {"id": 1, "name": "Konsultasi Bisnis", "desc": "Analisis usaha & strategi pertumbuhan yang terukur.", "icon": "📊"},
+  {"id": 2, "name": "Digital Marketing", "desc": "Iklan, SEO & media sosial — dengan laporan berkala.", "icon": "📣"},
+  {"id": 3, "name": "Desain & Branding", "desc": "Logo, identitas visual & materi promosi yang konsisten.", "icon": "🎨"},
+  {"id": 4, "name": "Pengembangan Website", "desc": "Company profile & toko online, mobile-first.", "icon": "💻"},
+  {"id": 5, "name": "Pelatihan & Workshop", "desc": "Pelatihan tim: digital marketing, layanan pelanggan.", "icon": "🎓"},
+  {"id": 6, "name": "Event Management", "desc": "Launching produk, gathering & acara perusahaan.", "icon": "🎉"}
+];
+const PROJECTS = [
+  {"title": "Rebranding Kopi Senja", "cat": "branding", "desc": "Identitas visual baru untuk kedai kopi lokal.", "img": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80"},
+  {"title": "Website Toko Batik Laras", "cat": "digital", "desc": "Katalog online + order via WhatsApp.", "img": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80"},
+  {"title": "Launching Produk X", "cat": "event", "desc": "Acara peluncuran produk untuk 300 tamu.", "img": "https://images.unsplash.com/photo-1542744094-24638eff58bb?w=800&q=80"},
+  {"title": "Kampanye Digital Klinik Sehat", "cat": "digital", "desc": "Iklan & konten sosial media klinik kesehatan.", "img": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80"},
+  {"title": "Identitas Visual Studio Yoga", "cat": "branding", "desc": "Logo & panduan brand untuk studio yoga.", "img": "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&q=80"},
+  {"title": "Company Profile PT Maju", "cat": "digital", "desc": "Website company profile mobile-first.", "img": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80"}
+];
+let selectedSvcs = new Set([4]);
+let lastConsult = null;
+function renderServices(){
+  document.getElementById("svcGrid").innerHTML = SERVICES.map(s => `
+    <article class="svc-card ${selectedSvcs.has(s.id) ? "selected" : ""} bg-white rounded-3xl overflow-hidden shadow cursor-pointer" onclick="toggleSvc(${s.id})">
+      <div class="p-5">
+        <div class="flex items-start justify-between">
+          <span class="text-3xl">${s.icon}</span>
+          <span class="bg-biz-cream text-biz-900 text-xs font-bold px-2 py-1 rounded-full">💬 Harga via WA</span>
+        </div>
+        <h3 class="font-semibold text-lg mt-3">${s.name}</h3>
+        <p class="text-sm text-stone-500 mt-1">${s.desc}</p>
+        <p class="text-xs mt-2 ${selectedSvcs.has(s.id) ? "text-green-700 font-semibold" : "text-stone-400"}">${selectedSvcs.has(s.id) ? "✔ Dipilih" : "Klik untuk pilih"}</p>
+      </div>
+    </article>`).join("");
+  document.getElementById("svcPicker").innerHTML = SERVICES.map(s => `
+    <label class="flex items-center gap-3 bg-biz-cream rounded-xl px-4 py-2 cursor-pointer">
+      <input type="checkbox" data-svc="${s.id}" ${selectedSvcs.has(s.id) ? "checked" : ""} onchange="toggleSvc(${s.id})" class="w-4 h-4 accent-sky-600">
+      <span class="flex-1 text-sm font-medium">${s.name}</span>
+    </label>`).join("");
+  document.getElementById("svcCount").textContent = selectedSvcs.size + " layanan";
+}
+function renderProjects(filter){
+  const list = PROJECTS.filter(p => filter === "semua" || p.cat === filter);
+  document.getElementById("pfGrid").innerHTML = list.map(p => `
+    <article class="pf-card bg-white rounded-3xl overflow-hidden shadow">
+      <img src="${p.img}" alt="${p.title}" class="w-full h-48 object-cover" loading="lazy">
+      <div class="p-5">
+        <span class="text-xs font-bold px-2 py-1 rounded-full bg-biz-sky text-biz-800">${p.cat === "branding" ? "Branding" : p.cat === "digital" ? "Digital" : "Event"}</span>
+        <h3 class="font-semibold text-lg mt-2">${p.title}</h3>
+        <p class="text-sm text-stone-500 mt-1">${p.desc}</p>
+      </div>
+    </article>`).join("");
+}
+function filterPf(cat, btn){
+  document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderProjects(cat);
+}
+function toggleSvc(id){
+  if (selectedSvcs.has(id)) selectedSvcs.delete(id); else selectedSvcs.add(id);
+  renderServices();
+}
+function toggleMenu(){
+  document.getElementById("mobileMenu").classList.toggle("hidden");
+}
+function toggleFaq(btn){
+  btn.closest(".faq-item").classList.toggle("open");
+}
+function submitConsult(e){
+  e.preventDefault();
+  if (selectedSvcs.size === 0){ showToast("Pilih minimal 1 layanan dulu"); return; }
+  const name = document.getElementById("csName").value.trim();
+  const wa = document.getElementById("csWa").value.trim();
+  const note = document.getElementById("csNote").value.trim();
+  if (!name || !wa){ showToast("Isi nama & nomor WhatsApp dulu"); return; }
+  const code = "CNS-" + Math.floor(100000 + Math.random() * 900000);
+  const svcNames = [...selectedSvcs].map(id => SERVICES.find(s => s.id === id).name).join(", ");
+  lastConsult = { code, name, wa, svcNames, note };
+  document.getElementById("consultCode").textContent = code;
+  document.getElementById("consultSummary").textContent = `${name} • ${svcNames}` + (note ? ` • "${note}"` : "");
+  document.getElementById("consultResult").classList.remove("hidden");
+  document.getElementById("consultResult").scrollIntoView({behavior:"smooth", block:"center"});
+  showToast("Permintaan konsultasi terkirim! Kode: " + code);
+}
+function consultWA(){
+  if (!lastConsult) return;
+  const msg = `Halo Cakra Mandiri! Saya ${lastConsult.name}, mau konsultasi gratis.
+
+Kode konsultasi: ${lastConsult.code}
+Layanan: ${lastConsult.svcNames}
+Nomor WA saya: ${lastConsult.wa}` + (lastConsult.note ? `
+Kebutuhan: ${lastConsult.note}` : "") + `
+
+Terima kasih!`;
+  window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+}
+let toastTimer;
+function showToast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.opacity = "1"; el.style.transform = "translate(-50%, 0)";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>{ el.style.opacity = "0"; el.style.transform = "translate(-50%, 1rem)"; }, 2500);
+}
+function animateStats(){
+  document.querySelectorAll(".stat-num").forEach(el => {
+    const target = parseInt(el.dataset.target, 10);
+    let cur = 0;
+    const step = Math.max(1, Math.floor(target / 40));
+    const timer = setInterval(() => {
+      cur += step;
+      if (cur >= target){ cur = target; clearInterval(timer); }
+      el.textContent = cur;
+    }, 30);
+  });
+}
+document.addEventListener("DOMContentLoaded", () => {
+  renderServices();
+  renderProjects("semua");
+  animateStats();
+});
+</script>
+</body>
+</html>

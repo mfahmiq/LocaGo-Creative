@@ -1,0 +1,67 @@
+PANDUAN — Cakra Mandiri (Company Profile Mobile-First)
+================================================================
+Prototype company profile mobile-first untuk prospek @recodex.co.id —
+dibuat oleh LocaGo Creative (locagocreative.my.id).
+Ini PROTOTYPE: isi di bawah masih contoh dan WAJIB disesuaikan dengan
+data asli perusahaan klien sebelum dipakai resmi.
+
+TENTANG PROTOTYPE INI
+---------------------
+Company profile satu halaman yang diutamakan nyaman dibuka dari HP
+(mobile-first): hero, statistik, tentang, layanan, portofolio dengan
+filter, alur kerja, testimoni, FAQ, dan form konsultasi gratis dengan
+kode konsultasi otomatis (CNS-XXXXXX) + konfirmasi via WhatsApp.
+Tidak ada harga yang dicantumkan — harga dibahas via WhatsApp setelah
+konsultasi, sesuai aturan LocaGo Creative.
+
+DATA CONTOH (ganti dengan data asli)
+------------------------------------
+Nama perusahaan : Cakra Mandiri (contoh — ganti dengan nama klien)
+Alamat          : Jl. Sudirman Kav. 52-53, Jakarta Selatan 12190 (contoh)
+WhatsApp        : 0812-3456-7941 (CONTOH — format WA: 6281234567941)
+Jam buka        : Senin – Jumat 09.00 – 18.00 WIB, Sabtu 09.00 – 14.00 WIB
+
+CARA MEMBUKA
+------------
+1. Double-click file index.html — website langsung terbuka di browser.
+   (Tidak perlu install apa pun.)
+2. Atau upload file index.html ke hosting statis apa pun
+   (Netlify, Vercel, GitHub Pages, Niagahoster, dll).
+
+FITUR
+-----
+- Menu mobile (hamburger) + navigasi sticky
+- Hero + statistik animasi (proyek, kepuasan, pengalaman)
+- Tentang perusahaan + keunggulan
+- Daftar layanan — klik untuk memilih, bisa lebih dari satu
+- Portofolio dengan filter kategori (Semua / Branding / Digital / Event)
+- Alur kerja 4 langkah
+- Testimoni (contoh — ganti dengan testimoni asli)
+- FAQ accordion (klik untuk buka/tutup)
+- Form konsultasi gratis: nama, WA, layanan, kebutuhan — keluar KODE
+  KONSULTASI (cth: CNS-123456) + konfirmasi otomatis ke WhatsApp
+- Tombol WhatsApp mengambang (pojok kanan bawah, nyaman di HP)
+
+CARA MENYESUAIKAN (edit file index.html dengan Notepad / VS Code)
+-----------------------------------------------------------------
+- Nama perusahaan & nomor WhatsApp : cari WA_NUMBER = "6281234567941"
+  di bagian bawah file, ganti dengan nomor WA asli (format: 62 + nomor).
+  Ganti juga "Cakra Mandiri" di judul, header, hero, dan footer.
+- Layanan : cari bagian const SERVICES = [ ... ] lalu ubah name, desc,
+  dan icon. HARGA: prototype ini sengaja TIDAK mencantumkan harga —
+  pelanggan diminta tanya via WhatsApp.
+- Portofolio : cari bagian const PROJECTS = [ ... ] lalu ganti title,
+  cat (branding/digital/event), desc, dan img (URL gambar asli).
+- Testimoni : ganti 3 testimoni contoh di bagian "Kata Mereka" dengan
+  testimoni asli klien.
+- Foto : ganti URL Unsplash dengan foto asli perusahaan/kantor.
+- Statistik : ubah angka data-target di bagian statistik.
+- Alamat & jam buka : cari bagian "Lokasi & Jam Buka" di HTML.
+- Warna tema : cari tailwind.config di <head> (warna navy + cyan).
+
+CATATAN
+-------
+- Gambar memakai URL Unsplash — butuh internet saat pertama dibuka.
+- Semua data form hanya tersimpan di browser pengunjung.
+- Bebas dipakai & dimodifikasi untuk usahamu. Dilarang dijual kembali
+  sebagai produk berbayar tanpa izin LocaGo Creative.

@@ -1,7 +1,60 @@
 {
  "updatedAt": "30 November 2026",
- "total": 180,
+ "total": 181,
  "items": [
+  {
+   "id": "sc-238",
+   "title": "Cakra Mandiri — Website Company Profile Mobile-First",
+   "slug": "company-profile-recodex",
+   "category": "Website AI Studio",
+   "techStack": [
+    "HTML",
+    "Tailwind CSS",
+    "JavaScript"
+   ],
+   "description": "Website company profile mobile-first siap pakai untuk perusahaan jasa (contoh: Cakra Mandiri): hero + statistik animasi, profil perusahaan, 6 layanan yang bisa dipilih, portofolio dengan filter kategori, alur kerja 4 langkah, testimoni, FAQ accordion, dan form konsultasi gratis dengan kode konsultasi otomatis (CNS-XXXXXX) yang dikonfirmasi via WhatsApp. Dibuat sebagai prototype untuk prospek @recodex.co.id — semua nama, layanan, dan kontak masih contoh, ganti dengan data asli klien mengikuti PANDUAN.txt.\n\nLihat demo live di /ai-studio/company-profile-recodex/ — download ZIP, ekstrak, lalu buka index.html atau upload ke hosting statis apa pun. Panduan penyesuaian (ganti nama, nomor WA, harga, layanan) ada di PANDUAN.txt di dalam ZIP.",
+   "shortDesc": "Website company profile mobile-first: hero + statistik, layanan bisa dipilih, portofolio berfilter, FAQ, dan form konsultasi gratis dengan kode + konfirmasi WhatsApp.",
+   "howItWorks": "Website statis satu file HTML (Tailwind CSS + JavaScript). Pemilihan layanan, filter portofolio, FAQ accordion, dan form konsultasi berjalan sepenuhnya di browser pengunjung; konfirmasi konsultasi dikirim terformat otomatis ke WhatsApp pemilik usaha.",
+   "requirements": "Browser modern apa pun. Tidak perlu server, database, atau instalasi — cukup buka index.html.",
+   "screenshots": [
+    "/screenshots/company-profile-recodex/screenshot_1.webp"
+   ],
+   "defaultCredentials": [],
+   "updatedAt": "30 November 2026",
+   "releaseDate": "30 November 2026",
+   "recentFastDownloads": 0,
+   "thumbnail": "/screenshots/company-profile-recodex/screenshot_1.webp",
+   "downloadsCount": 0,
+   "rating": 4.9,
+   "isPopular": true,
+   "isFree": true,
+   "hasDatabase": false,
+   "databaseType": "",
+   "fileSize": "9 KB",
+   "tutorialSteps": [
+    "Download berkas `company-profile-recodex.zip` dari tombol download.",
+    "Ekstrak berkas ZIP ke folder di komputermu.",
+    "Buka file `index.html` dengan double-click — website langsung tampil di browser.",
+    "Untuk online: upload file `index.html` ke hosting statis (Netlify, Vercel, GitHub Pages, atau hosting apa pun).",
+    "Sesuaikan nama, nomor WhatsApp, harga, dan konten mengikuti `PANDUAN.txt` di dalam ZIP."
+   ],
+   "keyFeatures": [
+    "Menu mobile (hamburger) + navigasi sticky",
+    "Hero + statistik animasi (proyek, kepuasan, pengalaman)",
+    "6 layanan — klik untuk memilih, lanjut ke form konsultasi",
+    "Portofolio dengan filter kategori (Branding / Digital / Event)",
+    "Alur kerja 4 langkah + testimoni + FAQ accordion",
+    "Form konsultasi gratis → kode konsultasi (CNS-XXXXXX) + konfirmasi via WhatsApp",
+    "Tombol WhatsApp mengambang, nyaman dibuka dari HP"
+   ],
+   "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=company-profile-recodex&step=1&max=8",
+   "downloadUrlFast": "/downloads/company-profile-recodex.zip",
+   "driveUrl": "",
+   "githubRepo": "",
+   "stars": 0,
+   "zipBytes": 9376,
+   "demoUrl": "/ai-studio/company-profile-recodex/"
+  },
   {
    "id": "sc-228",
    "title": "MaduAsli — Toko Madu & Herbal",
