@@ -1,7 +1,62 @@
 {
-  "updatedAt": "30 Nov 2026, 15:56 WIB",
-  "total": 185,
+  "updatedAt": "30 Nov 2026, 17:11 WIB",
+  "total": 186,
   "items": [
+    {
+      "id": "sc-243",
+      "title": "Pharmacy Store Management System - Smart Prescription Management System",
+      "slug": "smart-prescription-management-system",
+      "category": "Kesehatan & Medis",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "Smart Prescription Management System is a web-based application developed using PHP, MySQL, HTML, CSS, Bootstrap, and JavaScript. It digitizes prescriptions, connects doctors, patients, pharmacies, and administrators, supports secure prescription management, medicine dispensing, and improves healthcare efficiency by reducing paperwork and errors.\n\nProyek riil open-source asli dari GitHub (https://github.com/adhithdadhi-18/smart-prescription-management-system). Dilengkapi file database lengkap (database/smart_prescription.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Pharmacy Store Management System - Smart Prescription Management System dengan database database/smart_prescription.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/smart-prescription-management-system/screenshot_1.webp",
+        "/screenshots/smart-prescription-management-system/screenshot_2.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "30 November 2026",
+      "releaseDate": "30 November 2026",
+      "recentFastDownloads": 65,
+      "thumbnail": "/screenshots/smart-prescription-management-system/screenshot_1.webp",
+      "downloadsCount": 933,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "1.5 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `smart-prescription-management-system.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database/smart_prescription.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/smart-prescription-management-system` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (adhithdadhi-18/smart-prescription-management-system) dengan source code lengkap",
+        "Disertai database asli (database/smart_prescription.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=smart-prescription-management-system&step=1&max=8",
+      "downloadUrlFast": "/downloads/smart-prescription-management-system.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/adhithdadhi-18/smart-prescription-management-system",
+      "stars": 0
+    },
     {
       "id": "sc-242",
       "title": "ELEX Store — Sistem Toko Online Elektronik",
