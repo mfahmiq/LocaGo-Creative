@@ -1,7 +1,69 @@
 {
-  "updatedAt": "02 Dec 2026, 01:57 WIB",
-  "total": 212,
+  "updatedAt": "02 Dec 2026, 05:16 WIB",
+  "total": 213,
   "items": [
+    {
+      "id": "sc-270",
+      "title": "Comprehensive School Management System - Id Card Business Management System",
+      "slug": "id-card-business-management-system",
+      "category": "Pendidikan & Akademik",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "Id Card Business Management System using PHP and MySQL database. It helps you to take the student's data from schools or colleges in an organized way and it allows you to export all data in excel format with images. \n\nProyek riil open-source asli dari GitHub (https://github.com/kushkrg/Id-Card-Business-Management-System). Dilengkapi file database lengkap (Database/database.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Comprehensive School Management System - Id Card Business Management System dengan database Database/database.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/id-card-business-management-system/screenshot_1.webp",
+        "/screenshots/id-card-business-management-system/screenshot_2.webp",
+        "/screenshots/id-card-business-management-system/screenshot_3.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Admin",
+          "username": "admin@example.com",
+          "password": "Admin@123"
+        },
+        {
+          "role": "School",
+          "username": "school@example.com",
+          "password": "School@123"
+        }
+      ],
+      "updatedAt": "02 December 2026",
+      "releaseDate": "02 December 2026",
+      "recentFastDownloads": 74,
+      "thumbnail": "/screenshots/id-card-business-management-system/screenshot_1.webp",
+      "downloadsCount": 607,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "386 KB",
+      "tutorialSteps": [
+        "Ekstrak berkas `id-card-business-management-system.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `Database/database.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/id-card-business-management-system` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (kushkrg/Id-Card-Business-Management-System) dengan source code lengkap",
+        "Disertai database asli (Database/database.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=id-card-business-management-system&step=1&max=8",
+      "downloadUrlFast": "/downloads/id-card-business-management-system.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/kushkrg/Id-Card-Business-Management-System",
+      "stars": 2
+    },
     {
       "id": "sc-269",
       "title": "Aplikasi Ujian Online CBT & E-Learning - Ghaziexam",
