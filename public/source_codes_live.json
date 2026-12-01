@@ -18,7 +18,8 @@
       "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
       "screenshots": [
         "/screenshots/online-pharmacy/screenshot_1.webp",
-        "/screenshots/online-pharmacy/screenshot_2.webp"
+        "/screenshots/online-pharmacy/screenshot_2.webp",
+        "/screenshots/online-pharmacy/screenshot_3.webp"
       ],
       "defaultCredentials": [
         {
