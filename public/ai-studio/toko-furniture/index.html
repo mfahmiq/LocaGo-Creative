@@ -1,0 +1,227 @@
+<!-- Source Code Gratis by LocaGo Creative (locagocreative.my.id) -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KayuJati — Toko Furniture Kayu Jati | Jepara</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { serif: ['"Playfair Display"','serif'], sans: ['Poppins','sans-serif'] }, colors: { brand: {900:'#451a03',800:'#78350f',700:'#92400e',cream:'#fffbeb',gold:'#f59e0b'} } } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .menu-card{transition:transform .25s ease, box-shadow .25s ease}
+  .menu-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
+  .toast{transition:opacity .3s ease, transform .3s ease}
+  .tab-active{background:#92400e!important;color:#fff!important}
+</style>
+</head>
+<body class="font-sans bg-stone-50 text-stone-900">
+<header class="sticky top-0 z-50 text-white shadow-lg" style="background:#92400e">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2"><span class="text-2xl">🪑</span><span class="font-serif font-bold text-xl tracking-wide">KayuJati</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#produk" class="hover:opacity-80">Produk</a>
+      <a href="#tentang" class="hover:opacity-80">Tentang</a>
+      <a href="#testimoni" class="hover:opacity-80">Testimoni</a>
+      <a href="#lokasi" class="hover:opacity-80">Lokasi</a>
+    </nav>
+    <button onclick="toggleCart(true)" class="relative bg-white font-semibold px-4 py-2 rounded-full text-sm hover:bg-stone-100" style="color:#92400e">
+      🛒 Keranjang <span id="cartCount" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
+    </button>
+  </div>
+</header>
+<section class="relative h-[520px] md:h-[600px] overflow-hidden" style="background:#92400e">
+  <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80" alt="KayuJati" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
+  <div class="relative max-w-6xl mx-auto px-4 h-full flex flex-col justify-center text-white">
+    <span class="bg-white text-xs font-bold px-3 py-1 rounded-full w-max mb-4" style="color:#92400e">★ 4.9 — 2.300+ ulasan pelanggan</span>
+    <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight max-w-xl">Furniture Kayu Jati Asli,<br>Rumah Jadi <span class='text-amber-300'>Makin Hangat</span>.</h1>
+    <p class="mt-4 text-base md:text-lg text-white/85 max-w-lg">Furniture kayu jati asli Jepara — kuat, awet puluhan tahun, dan makin cantik seiring waktu. Custom ukuran? Bisa, chat kami dulu.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="#produk" class="bg-white font-semibold px-6 py-3 rounded-full hover:bg-stone-100" style="color:#92400e">Lihat Produk &amp; Pesan</a>
+      <a href="#lokasi" class="border-2 border-white/70 px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-stone-900">Jam Buka &amp; Lokasi</a>
+    </div>
+    <div class="mt-8 flex gap-6 text-sm text-white/80"><span>🕖 Buka 08.00 – 20.00 WIB</span><span>📍 Jepara</span><span>🛵 Gratis ongkir ≥ Rp5jt</span></div>
+  </div>
+</section>
+<section class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🪵</div><h3 class="font-semibold mt-2">Kayu Jati Asli</h3><p class="text-sm text-stone-500 mt-1">Jepara, kering oven</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🛠️</div><h3 class="font-semibold mt-2">Pengrajin Berpengalaman</h3><p class="text-sm text-stone-500 mt-1">20+ tahun berkarya</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🔧</div><h3 class="font-semibold mt-2">Custom Ukuran</h3><p class="text-sm text-stone-500 mt-1">Sesuai ruanganmu</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🚚</div><h3 class="font-semibold mt-2">Antar & Pasang</h3><p class="text-sm text-stone-500 mt-1">Se-Jawa, aman & rapi</p></div>
+</section>
+<section id="produk" class="max-w-6xl mx-auto px-4 py-8">
+  <h2 class="font-serif text-3xl md:text-4xl font-bold text-center">Katalog Furniture Kayu Jati</h2>
+  <p class="text-center text-stone-500 mt-2">Klik <b>+ Tambah</b> untuk masuk keranjang. Harga sudah termasuk finishing & packing kayu.</p>
+  <div class="flex justify-center gap-2 mt-6 flex-wrap" id="tabBar"></div>
+  <div id="menuGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"></div>
+</section>
+<section id="tentang" class="text-white py-14 mt-8" style="background:#92400e">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+    <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1000&q=80" alt="Tentang KayuJati" class="rounded-3xl shadow-2xl w-full h-72 object-cover">
+    <div>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold">Dari Tangan Pengrajin Jepara Langsung ke Rumahmu</h2>
+      <p class="mt-4 text-white/80 leading-relaxed">KayuJati berdiri 2015 di Jepara, kota ukir yang terkenal se-Indonesia. Kayu jati kami dikeringkan oven, dikerjakan pengrajin berpengalaman 20+ tahun, dan difinishing halus supaya awet puluhan tahun. 2.300+ rumah sudah memakai furniture kami.</p>
+      <ul class="mt-5 space-y-2 text-white/85"><li>✔ Kayu jati asli Jepara, kering oven</li><li>✔ Pengrajin berpengalaman 20+ tahun</li><li>✔ Garansi konstruksi 1 tahun</li></ul>
+    </div>
+  </div>
+</section>
+<section id="testimoni" class="max-w-6xl mx-auto px-4 py-14">
+  <h2 class="font-serif text-3xl md:text-4xl font-bold text-center">Kata Mereka</h2>
+  <div class="grid md:grid-cols-3 gap-5 mt-8"><div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Meja makannya kokoh banget, finishingnya halus. Sampai rumah packing kayu, aman!"</p><p class="mt-4 font-semibold">— Ibu Ratna, Jakarta</p></div>
+<div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Paket kamar set hemat dan hasilnya rapi. Kayu jatinya asli, wangi khas jati terasa."</p><p class="mt-4 font-semibold">— Pak Budi, Semarang</p></div>
+<div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Custom ukuran meja kerja sesuai ruangan, hasilnya pas banget. Pengerjaannya cepat dan rapi."</p><p class="mt-4 font-semibold">— Dewi, Surabaya</p></div></div>
+</section>
+<section id="lokasi" class="max-w-6xl mx-auto px-4 pb-14 grid md:grid-cols-2 gap-6">
+  <div class="bg-white rounded-3xl p-7 shadow">
+    <h3 class="font-serif text-2xl font-bold">📍 Lokasi &amp; Jam Buka</h3>
+    <p class="mt-3 text-stone-600">Jl. Raya Jepara – Kudus KM 8, Jepara 59461<br>(Dekat Sentra Ukir Jepara)</p>
+    <table class="mt-4 w-full text-sm">
+      <tr class="border-b"><td class="py-2 font-medium">Senin – Jumat</td><td class="py-2 text-right">08.00 – 20.00 WIB</td></tr>
+      <tr class="border-b"><td class="py-2 font-medium">Sabtu – Minggu</td><td class="py-2 text-right">08.00 – 17.00 WIB</td></tr>
+    </table>
+    <p class="mt-4 text-sm text-stone-500">📞 0812-3456-7944 &nbsp;•&nbsp; 📸 @kayujati.jepara</p>
+  </div>
+  <div class="text-white rounded-3xl p-7 shadow" style="background:#92400e">
+    <h3 class="font-serif text-2xl font-bold">Pesan Sekarang</h3>
+    <p class="mt-3 text-white/80 text-sm">Isi keranjang dari katalog di atas, lalu checkout lewat WhatsApp. Gratis ongkir order ≥ Rp5.000.000 se-Jawa, antar & pasang di tempat.</p>
+    <button onclick="toggleCart(true)" class="mt-5 bg-white font-semibold px-6 py-3 rounded-full hover:bg-stone-100" style="color:#92400e">Lihat Keranjang Saya</button>
+  </div>
+</section>
+<footer class="text-white/70 text-center py-6 text-sm" style="background:#1c1917">
+  © 2026 KayuJati • Source Code Gratis by LocaGo Creative (locagocreative.my.id)
+</footer>
+<div id="cartOverlay" onclick="toggleCart(false)" class="fixed inset-0 bg-black/50 z-[60] hidden"></div>
+<aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-[70] shadow-2xl translate-x-full transition-transform duration-300 flex flex-col">
+  <div class="flex items-center justify-between px-5 py-4 border-b">
+    <h3 class="font-serif text-xl font-bold">🛒 Keranjang Pesanan</h3>
+    <button onclick="toggleCart(false)" class="text-2xl leading-none px-2" aria-label="Tutup">×</button>
+  </div>
+  <div id="cartItems" class="flex-1 overflow-y-auto px-5 py-4 space-y-3"></div>
+  <div class="border-t px-5 py-4 space-y-3">
+    <label class="block text-sm font-medium">Nama Pemesan
+      <input id="buyerName" type="text" placeholder="cth: Budi Santoso" class="mt-1 w-full border rounded-lg px-3 py-2 text-sm">
+    </label>
+    <label class="block text-sm font-medium">Catatan / Alamat Antar (opsional)
+      <input id="buyerNote" type="text" placeholder="cth: ukuran 42, antar ke Jl. ..." class="mt-1 w-full border rounded-lg px-3 py-2 text-sm">
+    </label>
+    <div class="flex justify-between font-semibold"><span>Subtotal</span><span id="cartSubtotal">Rp0</span></div>
+    <div class="flex justify-between text-sm text-stone-500"><span>Ongkir</span><span id="cartOngkir">Rp0</span></div>
+    <div class="flex justify-between font-bold text-lg"><span>Total</span><span id="cartTotal">Rp0</span></div>
+    <button onclick="checkoutWA()" class="w-full bg-green-600 text-white font-semibold py-3 rounded-full hover:bg-green-700">✅ Pesan via WhatsApp</button>
+    <button onclick="clearCart()" class="w-full text-sm text-red-600 py-1 hover:underline">Kosongkan keranjang</button>
+  </div>
+</aside>
+<div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 text-white text-sm font-medium px-5 py-3 rounded-full shadow-xl z-[80] pointer-events-none" style="background:#92400e">Ditambahkan ke keranjang</div>
+<script>
+const WA_NUMBER = "6281234567944";
+const FREE_SHIP_MIN = 5000000;
+const SHIP_COST = 150000;
+const MENU = [{"id": 1, "name": "Meja Makan Jati 6 Kursi", "cat": "meja", "price": 4500000, "desc": "Meja makan jati solid 6 kursi, finishing natural, awet puluhan tahun.", "img": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80"}, {"id": 2, "name": "Kursi Kayu Jati Single", "cat": "kursi", "price": 850000, "desc": "Kursi jati single sandaran ukir, nyaman untuk ruang tamu & teras.", "img": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=600&q=80"}, {"id": 3, "name": "Lemari Pakaian 3 Pintu", "cat": "lemari", "price": 3200000, "desc": "Lemari pakaian 3 pintu + cermin, gantungan & laci lengkap.", "img": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=600&q=80"}, {"id": 4, "name": "Ranjang Kayu Jati Queen", "cat": "tempat-tidur", "price": 3800000, "desc": "Ranjang queen jati solid, dipan kokoh, cocok kasur 160x200.", "img": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600&q=80", "tag": "Best Seller"}, {"id": 5, "name": "Sofa Kayu Jati 3 Dudukan", "cat": "sofa", "price": 2900000, "desc": "Sofa kayu jati 3 dudukan + busa tebal, rangka jati asli.", "img": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80"}, {"id": 6, "name": "Meja Kerja Minimalis", "cat": "meja", "price": 1200000, "desc": "Meja kerja minimalis jati, laci 2, cocok untuk WFH & belajar.", "img": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600&q=80"}, {"id": 7, "name": "Rak Buku 5 Susun", "cat": "rak", "price": 950000, "desc": "Rak buku 5 susun jati, muat 100+ buku, finishing halus.", "img": "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=600&q=80"}, {"id": 8, "name": "Kursi Goyang Kayu", "cat": "kursi", "price": 1100000, "desc": "Kursi goyang jati klasik, ayunan halus, favorit untuk santai sore.", "img": "https://images.unsplash.com/photo-1503602642458-232111445657?w=600&q=80"}, {"id": 9, "name": "Nakas / Meja Samping", "cat": "rak", "price": 450000, "desc": "Nakas jati 1 laci, pas di samping ranjang untuk lampu & buku.", "img": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=600&q=80"}, {"id": 10, "name": "Bufet TV Kayu Jati", "cat": "lemari", "price": 1800000, "desc": "Bufet TV jati 2 pintu + rak, muat TV sampai 55 inci.", "img": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=600&q=80"}, {"id": 11, "name": "Paket Kamar Set (Ranjang+Lemari+Nakas)", "cat": "paket", "price": 6500000, "desc": "Paket kamar lengkap: ranjang queen, lemari 3 pintu, 2 nakas. Hemat Rp1jt.", "img": "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=600&q=80", "tag": "Best Seller"}, {"id": 12, "name": "Kursi Teras Set 2+1", "cat": "kursi", "price": 1500000, "desc": "Set kursi teras 2 kursi + 1 meja kecil, finishing tahan cuaca.", "img": "https://images.unsplash.com/photo-1499933374294-4584851497cc?w=600&q=80"}];
+const CATS = [["semua", "Semua"], ["meja", "🪵 Meja"], ["kursi", "🪑 Kursi"], ["lemari", "🚪 Lemari"], ["tempat-tidur", "🛏️ Tempat Tidur"], ["sofa", "🛋️ Sofa"], ["rak", "📚 Rak"], ["paket", "📦 Paket"]];
+const fmt = n => "Rp" + n.toLocaleString("id-ID");
+let cart = {};
+let currentCat = "semua";
+function renderTabs(){
+  document.getElementById("tabBar").innerHTML = CATS.map(c =>
+    `<button data-cat="${c[0]}" onclick="filterMenu('${c[0]}',this)" class="tab-btn px-5 py-2 rounded-full bg-white shadow text-sm font-semibold ${c[0]==='semua'?'tab-active':''}">${c[1]}</button>`).join("");
+}
+function renderMenu(){
+  const grid = document.getElementById("menuGrid");
+  const list = MENU.filter(m => currentCat==="semua" || m.cat===currentCat);
+  grid.innerHTML = list.map(m => `
+    <article class="menu-card bg-white rounded-3xl overflow-hidden shadow">
+      <div class="relative bg-stone-200">
+        <img src="${m.img}" alt="${m.name}" class="w-full h-44 object-cover" loading="lazy">
+        ${m.tag ? `<span class="absolute top-3 left-3 bg-amber-400 text-stone-900 text-xs font-bold px-2 py-1 rounded-full">${m.tag}</span>` : ""}
+      </div>
+      <div class="p-5">
+        <h3 class="font-semibold text-lg">${m.name}</h3>
+        <p class="text-sm text-stone-500 mt-1">${m.desc}</p>
+        <div class="flex items-center justify-between mt-4">
+          <span class="font-bold text-lg">${fmt(m.price)}</span>
+          <button onclick="addToCart(${m.id})" class="text-white text-sm font-semibold px-4 py-2 rounded-full hover:opacity-90" style="background:#92400e">+ Tambah</button>
+        </div>
+      </div>
+    </article>`).join("");
+}
+function filterMenu(cat, btn){
+  currentCat = cat;
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("tab-active"));
+  btn.classList.add("tab-active");
+  renderMenu();
+}
+function addToCart(id){ cart[id] = (cart[id]||0) + 1; updateCartUI(); const m = MENU.find(x=>x.id===id); showToast(m.name + " ditambahkan ke keranjang"); }
+function changeQty(id, delta){ cart[id] = (cart[id]||0) + delta; if (cart[id] <= 0) delete cart[id]; updateCartUI(); }
+function clearCart(){ cart = {}; updateCartUI(); showToast("Keranjang dikosongkan"); }
+function cartTotals(){
+  let sub = 0, count = 0;
+  for (const [id, qty] of Object.entries(cart)){ const m = MENU.find(x=>x.id===+id); sub += m.price * qty; count += qty; }
+  const ongkir = sub === 0 ? 0 : (sub >= FREE_SHIP_MIN ? 0 : SHIP_COST);
+  return { sub, ongkir, total: sub + ongkir, count };
+}
+function updateCartUI(){
+  const t = cartTotals();
+  document.getElementById("cartCount").textContent = t.count;
+  document.getElementById("cartSubtotal").textContent = fmt(t.sub);
+  document.getElementById("cartOngkir").textContent = t.ongkir === 0 ? (t.sub ? "Gratis" : fmt(0)) : fmt(t.ongkir);
+  document.getElementById("cartTotal").textContent = fmt(t.total);
+  const box = document.getElementById("cartItems");
+  if (t.count === 0){ box.innerHTML = `<p class="text-center text-stone-400 py-10">Keranjang masih kosong.<br>Pilih produk favoritmu di atas</p>`; return; }
+  box.innerHTML = Object.entries(cart).map(([id, qty]) => {
+    const m = MENU.find(x=>x.id===+id);
+    return `<div class="flex items-center gap-3 bg-stone-100 rounded-xl p-3">
+      <img src="${m.img}" alt="${m.name}" class="w-14 h-14 object-cover rounded-lg bg-stone-200">
+      <div class="flex-1"><p class="font-semibold text-sm">${m.name}</p><p class="text-xs text-stone-500">${fmt(m.price)} × ${qty}</p></div>
+      <div class="flex items-center gap-2">
+        <button onclick="changeQty(${m.id},-1)" class="w-7 h-7 rounded-full bg-white shadow font-bold" aria-label="Kurangi">−</button>
+        <span class="font-semibold w-4 text-center">${qty}</span>
+        <button onclick="changeQty(${m.id},1)" class="w-7 h-7 rounded-full bg-white shadow font-bold" aria-label="Tambah">+</button>
+      </div>
+      <span class="font-bold text-sm w-20 text-right">${fmt(m.price*qty)}</span>
+    </div>`;
+  }).join("") + (t.sub >= FREE_SHIP_MIN ? `<p class="text-green-700 text-sm font-medium">🎉 Selamat! Ongkir GRATIS (order ≥ ${fmt(FREE_SHIP_MIN)})</p>` : `<p class="text-sm text-stone-500">Tambah ${fmt(FREE_SHIP_MIN - t.sub)} lagi untuk gratis ongkir.</p>`);
+}
+function toggleCart(open){
+  document.getElementById("cartDrawer").style.transform = open ? "translateX(0)" : "translateX(100%)";
+  document.getElementById("cartOverlay").classList.toggle("hidden", !open);
+}
+let toastTimer;
+function showToast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.opacity = "1"; el.style.transform = "translate(-50%, 0)";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>{ el.style.opacity = "0"; el.style.transform = "translate(-50%, 1rem)"; }, 2200);
+}
+function checkoutWA(){
+  const t = cartTotals();
+  if (t.count === 0){ showToast("Keranjang masih kosong — pilih produk dulu"); return; }
+  const name = document.getElementById("buyerName").value.trim() || "Pelanggan";
+  const note = document.getElementById("buyerNote").value.trim();
+  const lines = Object.entries(cart).map(([id, qty]) => {
+    const m = MENU.find(x=>x.id===+id);
+    return `• ${m.name} × ${qty} — ${fmt(m.price*qty)}`;
+  });
+  const msg = `Halo KayuJati! Saya ${name}, mau pesan:
+
+${lines.join(String.fromCharCode(10))}
+
+Subtotal: ${fmt(t.sub)}
+Ongkir: ${t.ongkir === 0 ? "Gratis" : fmt(t.ongkir)}
+Total: ${fmt(t.total)}${note ? `
+
+Catatan: ${note}` : ""}
+
+Terima kasih!`;
+  window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+}
+renderTabs();
+renderMenu();
+updateCartUI();
+</script>
+</body>
+</html>
