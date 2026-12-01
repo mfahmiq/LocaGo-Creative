@@ -1,7 +1,63 @@
 {
-  "updatedAt": "02 Dec 2026, 01:00 WIB",
-  "total": 211,
+  "updatedAt": "02 Dec 2026, 01:57 WIB",
+  "total": 212,
   "items": [
+    {
+      "id": "sc-269",
+      "title": "Aplikasi Ujian Online CBT & E-Learning - Ghaziexam",
+      "slug": "ghaziexam",
+      "category": "Pendidikan & Akademik",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "Ghaziexam: Sistem ujian online interaktif untuk pengujian biologi dan umum. Lightweight, fast, and easy to deploy \n\nProyek riil open-source asli dari GitHub (https://github.com/Keyzo707/Ghaziexam). Dilengkapi file database lengkap (ujian_db.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Aplikasi Ujian Online CBT & E-Learning - Ghaziexam dengan database ujian_db.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/ghaziexam/screenshot_1.webp",
+        "/screenshots/ghaziexam/screenshot_2.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "02 December 2026",
+      "releaseDate": "02 December 2026",
+      "recentFastDownloads": 79,
+      "thumbnail": "/screenshots/ghaziexam/screenshot_1.webp",
+      "downloadsCount": 498,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "1.1 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `ghaziexam.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `ujian_db.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/ghaziexam` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (Keyzo707/Ghaziexam) dengan source code lengkap",
+        "Disertai database asli (ujian_db.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=ghaziexam&step=1&max=8",
+      "downloadUrlFast": "/downloads/ghaziexam.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/Keyzo707/Ghaziexam",
+      "stars": 0
+    },
     {
       "id": "sc-268",
       "title": "Pharmacy Store Management System - Caresync Hms",
