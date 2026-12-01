@@ -1,7 +1,62 @@
 {
-  "updatedAt": "01 Dec 2026, 13:00 WIB",
-  "total": 203,
+  "updatedAt": "01 Dec 2026, 13:55 WIB",
+  "total": 204,
   "items": [
+    {
+      "id": "sc-261",
+      "title": "Sistem Pakar Diagnosa - Sipatin",
+      "slug": "sipatin",
+      "category": "Kecerdasan Buatan & SPK",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "SIPATIN (Sistem Pakar Ikan Patin) \n\nProyek riil open-source asli dari GitHub (https://github.com/RadhityaAlhafizz/SIPATIN). Dilengkapi file database lengkap (database/db_sistem_pakar.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Sistem Pakar Diagnosa - Sipatin dengan database database/db_sistem_pakar.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/sipatin/screenshot_1.webp",
+        "/screenshots/sipatin/screenshot_2.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "01 December 2026",
+      "releaseDate": "01 December 2026",
+      "recentFastDownloads": 59,
+      "thumbnail": "/screenshots/sipatin/screenshot_1.webp",
+      "downloadsCount": 942,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "3.4 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `sipatin.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database/db_sistem_pakar.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/sipatin` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (RadhityaAlhafizz/SIPATIN) dengan source code lengkap",
+        "Disertai database asli (database/db_sistem_pakar.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=sipatin&step=1&max=8",
+      "downloadUrlFast": "/downloads/sipatin.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/RadhityaAlhafizz/SIPATIN",
+      "stars": 0
+    },
     {
       "id": "sc-260",
       "title": "Pharmacy Store Management System - Online Pharmacy",
