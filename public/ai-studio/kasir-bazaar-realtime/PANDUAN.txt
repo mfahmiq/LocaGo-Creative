@@ -1,0 +1,43 @@
+PANDUAN — KASIRBAZAAR (Kasir Tenant Bazaar Realtime)
+=====================================================
+Aplikasi kasir "KasirBazaar" — PROTOTYPE CONTOH.
+Source code gratis by LocaGo Creative (locagocreative.my.id).
+
+Dibuat sebagai prototype untuk tenant bazaar yang butuh kasir custom
+realtime tanpa langganan bulanan (contoh: jualan di bazaar, Moka makin
+mahal). Semua nama, produk, harga, dan nomor WhatsApp di file ini
+semuanya CONTOH (placeholder). Ganti dengan data usahamu sendiri
+mengikuti panduan di bawah — atau minta LocaGo Creative merapikannya
+sesuai maumu.
+
+CARA MEMBUKA
+------------
+1. Double-click file index.html — aplikasi langsung terbuka di browser.
+   (Tidak perlu install apa pun.)
+2. Atau upload file index.html ke hosting statis apa pun
+   (Netlify, Vercel, GitHub Pages, Niagahoster, dll).
+
+FITUR
+-----
+- 12 produk contoh (fashion, snack, minuman, aksesoris, dekorasi) dengan filter kategori
+- Keranjang kasir: tambah/kurangi jumlah, total bayar otomatis
+- Metode bayar Tunai / QRIS / Transfer + hitung kembalian otomatis
+- Dashboard realtime: omzet hari ini, jumlah transaksi, item terjual, produk terlaris
+- Riwayat transaksi hari ini (kode transaksi otomatis KSR-XXXXXX)
+- Export rekap penjualan ke spreadsheet (CSV)
+- Kirim rekap harian ke WhatsApp
+- Data tersimpan di browser (localStorage) — jalan offline, tanpa server, tanpa langganan bulanan
+
+CARA MENYESUAIKAN (edit file index.html dengan Notepad / VS Code)
+-----------------------------------------------------------------
+- Nama toko & nomor WhatsApp : cari WA_NUMBER = "6281234567941" di bagian bawah file, ganti dengan nomor WA kamu (format: 62 + nomor).
+- Produk & harga : cari bagian const PRODUCTS = [ ... ] lalu ubah name, price, desc, emoji, dan cat (kategori).
+- Kategori produk : cari tombol-tombol di <div id="catTabs"> dan sesuaikan dengan kategorimu.
+- Warna tema : cari tailwind.config di <head> (warna cokelat amber).
+
+CATATAN
+-------
+- Gambar hero memakai URL Unsplash — butuh internet saat pertama dibuka.
+- Semua data transaksi hanya tersimpan di browser perangkatmu.
+- Bebas dipakai & dimodifikasi untuk usahamu. Dilarang dijual kembali
+  sebagai produk berbayar tanpa izin LocaGo Creative.

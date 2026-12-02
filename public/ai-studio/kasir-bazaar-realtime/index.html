@@ -1,0 +1,325 @@
+<!-- Source Code Gratis by LocaGo Creative (locagocreative.my.id) -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KasirBazaar — Kasir Tenant Bazaar Realtime | Tanpa Langganan Bulanan</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { serif: ['"Playfair Display"','serif'], sans: ['Poppins','sans-serif'] }, colors: { brand: {900:'#78350f',800:'#92400e',700:'#b45309',cream:'#fffbeb',gold:'#f59e0b'} } } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .menu-card{transition:transform .25s ease, box-shadow .25s ease}
+  .menu-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
+  .toast{transition:opacity .3s ease, transform .3s ease}
+  .tab-active{background:#b45309!important;color:#fff!important}
+  .pay-active{background:#b45309!important;color:#fff!important;border-color:#b45309!important}
+</style>
+</head>
+<body class="font-sans bg-amber-50 text-stone-900">
+<header class="sticky top-0 z-50 text-white shadow-lg" style="background:#92400e">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2"><span class="text-2xl">🧺</span><span class="font-serif font-bold text-xl tracking-wide">KasirBazaar</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#produk" class="hover:text-amber-200">Produk</a>
+      <a href="#kasir" class="hover:text-amber-200">Kasir</a>
+      <a href="#rekap" class="hover:text-amber-200">Rekap Harian</a>
+      <a href="#riwayat" class="hover:text-amber-200">Riwayat</a>
+    </nav>
+    <a href="#kasir" class="bg-amber-500 hover:bg-amber-400 text-amber-950 font-semibold text-sm px-4 py-2 rounded-full">Buka Kasir</a>
+  </div>
+</header>
+
+<section class="relative">
+  <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&q=80" alt="Suasana toko bazaar" class="w-full h-72 md:h-96 object-cover">
+  <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end">
+    <div class="max-w-6xl mx-auto px-4 pb-8 w-full text-white">
+      <h1 class="font-serif font-bold text-3xl md:text-5xl leading-tight">Kasir Tenant Bazaar, Realtime.</h1>
+      <p class="mt-2 text-amber-100 max-w-2xl">Jualan di bazaar tanpa ribet: scan produk, total langsung kehitung, omzet hari ini kelihatan detik itu juga. Tanpa langganan bulanan — data tersimpan di perangkatmu sendiri.</p>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <a href="#kasir" class="bg-amber-500 hover:bg-amber-400 text-amber-950 font-semibold px-5 py-2.5 rounded-full text-sm">Mulai Jualan</a>
+        <a href="#rekap" class="bg-white/15 hover:bg-white/25 backdrop-blur font-semibold px-5 py-2.5 rounded-full text-sm">Lihat Rekap Hari Ini</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Dashboard realtime -->
+<section id="rekap" class="max-w-6xl mx-auto px-4 -mt-6 relative z-10">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="bg-white rounded-2xl shadow p-4 text-center">
+      <p class="text-xs text-stone-500 font-medium">Omzet Hari Ini</p>
+      <p id="statOmzet" class="text-xl md:text-2xl font-bold text-amber-700 mt-1">Rp0</p>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-4 text-center">
+      <p class="text-xs text-stone-500 font-medium">Transaksi</p>
+      <p id="statTrx" class="text-xl md:text-2xl font-bold text-amber-700 mt-1">0</p>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-4 text-center">
+      <p class="text-xs text-stone-500 font-medium">Item Terjual</p>
+      <p id="statItem" class="text-xl md:text-2xl font-bold text-amber-700 mt-1">0</p>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-4 text-center">
+      <p class="text-xs text-stone-500 font-medium">Produk Terlaris</p>
+      <p id="statTop" class="text-lg md:text-xl font-bold text-amber-700 mt-1">—</p>
+    </div>
+  </div>
+  <p class="text-center text-xs text-stone-500 mt-3">Angka di atas berubah otomatis setiap ada transaksi baru — tanpa refresh, tanpa aplikasi tambahan.</p>
+</section>
+
+<!-- Produk + Kasir -->
+<section id="produk" class="max-w-6xl mx-auto px-4 py-10">
+  <h2 class="font-serif font-bold text-2xl md:text-3xl">Produk Jualan</h2>
+  <p class="text-stone-600 mt-1 text-sm">Klik tombol + untuk masukin ke keranjang kasir. Harga dan produk contoh — ganti sesuai daganganmu di PANDUAN.txt.</p>
+  <div class="flex flex-wrap gap-2 mt-4" id="catTabs">
+    <button data-cat="Semua" onclick="filterCat('Semua')" class="tab-active px-4 py-1.5 rounded-full text-sm border border-amber-700 font-medium">Semua</button>
+    <button data-cat="Fashion" onclick="filterCat('Fashion')" class="px-4 py-1.5 rounded-full text-sm border border-amber-700 font-medium">Fashion</button>
+    <button data-cat="Snack" onclick="filterCat('Snack')" class="px-4 py-1.5 rounded-full text-sm border border-amber-700 font-medium">Snack</button>
+    <button data-cat="Minuman" onclick="filterCat('Minuman')" class="px-4 py-1.5 rounded-full text-sm border border-amber-700 font-medium">Minuman</button>
+    <button data-cat="Aksesoris" onclick="filterCat('Aksesoris')" class="px-4 py-1.5 rounded-full text-sm border border-amber-700 font-medium">Aksesoris</button>
+    <button data-cat="Dekorasi" onclick="filterCat('Dekorasi')" class="px-4 py-1.5 rounded-full text-sm border border-amber-700 font-medium">Dekorasi</button>
+  </div>
+  <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt-5"></div>
+</section>
+
+<section id="kasir" class="max-w-6xl mx-auto px-4 pb-10">
+  <div class="grid md:grid-cols-5 gap-6">
+    <div class="md:col-span-3 bg-white rounded-2xl shadow p-5">
+      <h2 class="font-serif font-bold text-2xl">Keranjang Kasir</h2>
+      <div id="cartList" class="mt-4 space-y-3 text-sm"><p class="text-stone-500">Keranjang masih kosong. Pilih produk di atas dulu ya.</p></div>
+      <div class="border-t mt-5 pt-4 flex items-center justify-between">
+        <span class="font-semibold">Total Bayar</span>
+        <span id="cartTotal" class="text-2xl font-bold text-amber-700">Rp0</span>
+      </div>
+      <p class="text-xs text-stone-500 mt-1">Metode bayar:</p>
+      <div class="flex flex-wrap gap-2 mt-2">
+        <button onclick="setPay('Tunai')" id="payTunai" class="pay-active px-4 py-2 rounded-full text-sm border border-stone-300 font-medium">💵 Tunai</button>
+        <button onclick="setPay('QRIS')" id="payQRIS" class="px-4 py-2 rounded-full text-sm border border-stone-300 font-medium">📱 QRIS</button>
+        <button onclick="setPay('Transfer')" id="payTransfer" class="px-4 py-2 rounded-full text-sm border border-stone-300 font-medium">🏦 Transfer</button>
+      </div>
+      <div class="flex items-center gap-3 mt-4">
+        <label class="text-sm text-stone-600">Bayar:</label>
+        <input id="payAmount" type="number" min="0" placeholder="cth: 100000" class="border rounded-lg px-3 py-2 w-40 text-sm">
+        <span id="changeInfo" class="text-sm font-medium text-emerald-700"></span>
+      </div>
+      <button onclick="checkout()" class="mt-5 w-full bg-amber-700 hover:bg-amber-800 text-white font-semibold py-3 rounded-xl">✅ Selesaikan Transaksi</button>
+      <p id="checkoutMsg" class="text-sm text-emerald-700 font-medium mt-3 text-center"></p>
+    </div>
+    <div class="md:col-span-2 space-y-6">
+      <div class="bg-white rounded-2xl shadow p-5">
+        <h3 class="font-bold text-lg">Kenapa cocok buat tenant bazaar?</h3>
+        <ul class="mt-3 space-y-2 text-sm text-stone-700">
+          <li>⚡ <b>Realtime:</b> omzet &amp; item terjual kehitung detik itu juga.</li>
+          <li>💸 <b>Tanpa langganan bulanan:</b> sekali pakai, data milikmu sendiri.</li>
+          <li>📶 <b>Jalan offline:</b> tidak butuh internet saat jualan.</li>
+          <li>📊 <b>Rekap spreadsheet:</b> export CSV buat dicek berkala.</li>
+          <li>📱 <b>Kirim rekap ke WA:</b> rekap harian langsung terkirim ke WhatsApp.</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-5">
+        <h3 class="font-bold text-lg">Rekap &amp; Export</h3>
+        <p class="text-sm text-stone-600 mt-1">Unduh rekap penjualan hari ini sebagai file spreadsheet (CSV) atau kirim ringkasannya ke WhatsApp.</p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <button onclick="exportCSV()" class="bg-stone-900 hover:bg-stone-700 text-white text-sm font-semibold px-4 py-2 rounded-full">⬇️ Export CSV</button>
+          <button onclick="sendWA()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold px-4 py-2 rounded-full">💬 Kirim Rekap ke WA</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Riwayat -->
+<section id="riwayat" class="max-w-6xl mx-auto px-4 pb-12">
+  <h2 class="font-serif font-bold text-2xl">Riwayat Transaksi Hari Ini</h2>
+  <div class="bg-white rounded-2xl shadow mt-4 overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead><tr class="text-left border-b bg-amber-50"><th class="px-4 py-3">Kode</th><th class="px-4 py-3">Waktu</th><th class="px-4 py-3">Item</th><th class="px-4 py-3">Metode</th><th class="px-4 py-3 text-right">Total</th></tr></thead>
+      <tbody id="historyBody"><tr><td colspan="5" class="px-4 py-4 text-stone-500 text-center">Belum ada transaksi hari ini.</td></tr></tbody>
+    </table>
+  </div>
+  <button onclick="resetDay()" class="mt-3 text-xs text-stone-500 underline">Reset data hari ini</button>
+</section>
+
+<footer class="border-t bg-white">
+  <div class="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-stone-500">
+    <p class="font-semibold text-stone-700">KasirBazaar — Kasir Tenant Bazaar Realtime</p>
+    <p class="mt-1">Prototype kasar oleh LocaGo Creative — sesuaikan nama, produk, harga &amp; nomor WA mengikuti PANDUAN.txt di dalam ZIP. Tanpa langganan bulanan, tanpa server.</p>
+    <p class="mt-2 text-xs">Source Code Gratis by LocaGo Creative · locagocreative.my.id</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 bg-stone-900 text-white text-sm px-5 py-3 rounded-full shadow-lg opacity-0 pointer-events-none">Ditambahkan ke keranjang</div>
+
+<script>
+const WA_NUMBER = '6281234567941';
+const PRODUCTS = [
+  {id:1, name:'Kaos Polos Premium', desc:'Kaos katun combed 30s, adem dipakai', price:45000, emoji:'👕', cat:'Fashion'},
+  {id:2, name:'Kerudung Voal Motif', desc:'Voal premium, motif cantik, mudah dibentuk', price:55000, emoji:'🧕', cat:'Fashion'},
+  {id:3, name:'Tas Tote Kanvas', desc:'Tote kanvas tebal, muat laptop 13 inci', price:65000, emoji:'👜', cat:'Fashion'},
+  {id:4, name:'Kopi Gula Aren', desc:'Kopi susu gula aren asli, dingin segar', price:18000, emoji:'☕', cat:'Minuman'},
+  {id:5, name:'Es Teh Jumbo', desc:'Teh melati manis, gelas jumbo 650ml', price:10000, emoji:'🥤', cat:'Minuman'},
+  {id:6, name:'Risoles Mayo (isi 5)', desc:'Risoles mayo lumer, isi 5 pcs', price:15000, emoji:'🥟', cat:'Snack'},
+  {id:7, name:'Kue Kering Toples', desc:'Kue kering renyah, toples 500gr', price:35000, emoji:'🍪', cat:'Snack'},
+  {id:8, name:'Gelang Manik', desc:'Gelang manik handmade, warna-warni', price:25000, emoji:'📿', cat:'Aksesoris'},
+  {id:9, name:'Gantungan Kunci', desc:'Gantungan kunci lucu, bahan akrilik', price:12000, emoji:'🔑', cat:'Aksesoris'},
+  {id:10, name:'Stiker Pack', desc:'Paket 10 stiker vinyl anti air', price:8000, emoji:'✨', cat:'Aksesoris'},
+  {id:11, name:'Tanaman Hias Mini', desc:'Tanaman hias mini + pot cantik', price:30000, emoji:'🪴', cat:'Dekorasi'},
+  {id:12, name:'Lampu Tumblr LED', desc:'Lampu tumblr 3 meter, hangat', price:40000, emoji:'💡', cat:'Dekorasi'}
+];
+let cart = {};
+let payMethod = 'Tunai';
+let activeCat = 'Semua';
+let txns = [];
+try { txns = JSON.parse(localStorage.getItem('kasirBazaarTx') || '[]'); } catch(e) { txns = []; }
+
+function fmt(n){ return 'Rp' + n.toLocaleString('id-ID'); }
+function saveTx(){ try { localStorage.setItem('kasirBazaarTx', JSON.stringify(txns)); } catch(e){} }
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.style.opacity = '1'; t.style.transform = 'translate(-50%, 0)';
+  setTimeout(()=>{ t.style.opacity = '0'; }, 1800);
+}
+function renderProducts(){
+  const grid = document.getElementById('productGrid');
+  const list = PRODUCTS.filter(p => activeCat === 'Semua' || p.cat === activeCat);
+  grid.innerHTML = list.map(p => `
+    <div class="menu-card bg-white rounded-2xl shadow p-4 flex flex-col">
+      <div class="text-4xl">${p.emoji}</div>
+      <h3 class="font-semibold mt-2">${p.name}</h3>
+      <p class="text-xs text-stone-500 flex-1">${p.desc}</p>
+      <p class="font-bold text-amber-700 mt-2">${fmt(p.price)}</p>
+      <button onclick="addToCart(${p.id})" class="mt-2 bg-amber-700 hover:bg-amber-800 text-white text-sm font-semibold py-2 rounded-full">+ Tambah</button>
+    </div>`).join('');
+  document.querySelectorAll('#catTabs button').forEach(b => {
+    b.classList.toggle('tab-active', b.dataset.cat === activeCat);
+  });
+}
+function filterCat(c){ activeCat = c; renderProducts(); }
+function addToCart(id){
+  cart[id] = (cart[id] || 0) + 1;
+  renderCart();
+  const p = PRODUCTS.find(x => x.id === id);
+  showToast(p.name + ' ditambahkan');
+}
+function changeQty(id, d){
+  cart[id] = (cart[id] || 0) + d;
+  if (cart[id] <= 0) delete cart[id];
+  renderCart();
+}
+function cartTotal(){
+  return Object.entries(cart).reduce((s, [id, q]) => s + PRODUCTS.find(p => p.id == id).price * q, 0);
+}
+function renderCart(){
+  const list = document.getElementById('cartList');
+  const entries = Object.entries(cart);
+  if (!entries.length) {
+    list.innerHTML = '<p class="text-stone-500">Keranjang masih kosong. Pilih produk di atas dulu ya.</p>';
+  } else {
+    list.innerHTML = entries.map(([id, q]) => {
+      const p = PRODUCTS.find(x => x.id == id);
+      return `<div class="flex items-center justify-between gap-2 border-b pb-2">
+        <div><p class="font-medium">${p.emoji} ${p.name}</p><p class="text-xs text-stone-500">${fmt(p.price)} / pcs</p></div>
+        <div class="flex items-center gap-2">
+          <button onclick="changeQty(${p.id},-1)" class="w-7 h-7 rounded-full border font-bold">−</button>
+          <span class="font-semibold w-5 text-center">${q}</span>
+          <button onclick="changeQty(${p.id},1)" class="w-7 h-7 rounded-full border font-bold">+</button>
+        </div>
+        <p class="font-semibold w-24 text-right">${fmt(p.price * q)}</p>
+      </div>`;
+    }).join('');
+  }
+  document.getElementById('cartTotal').textContent = fmt(cartTotal());
+  updateChange();
+}
+function setPay(m){
+  payMethod = m;
+  ['Tunai','QRIS','Transfer'].forEach(x => {
+    document.getElementById('pay' + x).classList.toggle('pay-active', x === m);
+  });
+  updateChange();
+}
+function updateChange(){
+  const paid = parseInt(document.getElementById('payAmount').value || '0', 10) || 0;
+  const total = cartTotal();
+  const el = document.getElementById('changeInfo');
+  if (!paid) { el.textContent = ''; return; }
+  el.textContent = paid >= total ? 'Kembalian: ' + fmt(paid - total) : 'Kurang: ' + fmt(total - paid);
+}
+document.getElementById('payAmount').addEventListener('input', updateChange);
+function checkout(){
+  const total = cartTotal();
+  if (!total) { showToast('Keranjang masih kosong'); return; }
+  const paid = parseInt(document.getElementById('payAmount').value || '0', 10) || 0;
+  if (payMethod === 'Tunai' && paid > 0 && paid < total) { showToast('Uang bayar kurang dari total'); return; }
+  const items = Object.entries(cart).map(([id, q]) => {
+    const p = PRODUCTS.find(x => x.id == id);
+    return {name: p.name, qty: q, price: p.price};
+  });
+  const code = 'KSR-' + Math.random().toString(36).slice(2, 8).toUpperCase();
+  const now = new Date();
+  txns.push({code, time: now.toLocaleTimeString('id-ID', {hour:'2-digit', minute:'2-digit'}), items, total, method: payMethod});
+  saveTx();
+  cart = {};
+  document.getElementById('payAmount').value = '';
+  document.getElementById('checkoutMsg').textContent = 'Transaksi ' + code + ' berhasil — ' + fmt(total) + ' (' + payMethod + ').';
+  renderCart(); renderStats(); renderHistory();
+  showToast('Transaksi berhasil disimpan');
+}
+function todayTxns(){
+  return txns;
+}
+function renderStats(){
+  const total = txns.reduce((s, t) => s + t.total, 0);
+  const items = txns.reduce((s, t) => s + t.items.reduce((a, i) => a + i.qty, 0), 0);
+  const counts = {};
+  txns.forEach(t => t.items.forEach(i => { counts[i.name] = (counts[i.name] || 0) + i.qty; }));
+  let top = '—', topN = 0;
+  Object.entries(counts).forEach(([n, c]) => { if (c > topN) { top = n; topN = c; } });
+  document.getElementById('statOmzet').textContent = fmt(total);
+  document.getElementById('statTrx').textContent = txns.length;
+  document.getElementById('statItem').textContent = items;
+  document.getElementById('statTop').textContent = top;
+}
+function renderHistory(){
+  const tb = document.getElementById('historyBody');
+  if (!txns.length) {
+    tb.innerHTML = '<tr><td colspan="5" class="px-4 py-4 text-stone-500 text-center">Belum ada transaksi hari ini.</td></tr>';
+    return;
+  }
+  tb.innerHTML = txns.slice().reverse().map(t => `<tr class="border-b">
+    <td class="px-4 py-3 font-medium">${t.code}</td>
+    <td class="px-4 py-3">${t.time}</td>
+    <td class="px-4 py-3">${t.items.map(i => i.qty + '× ' + i.name).join(', ')}</td>
+    <td class="px-4 py-3">${t.method}</td>
+    <td class="px-4 py-3 text-right font-semibold">${fmt(t.total)}</td>
+  </tr>`).join('');
+}
+function exportCSV(){
+  if (!txns.length) { showToast('Belum ada transaksi untuk diexport'); return; }
+  let csv = 'Kode,Waktu,Item,Jumlah,Harga,Metode,Total\n';
+  txns.forEach(t => t.items.forEach(i => {
+    csv += `${t.code},${t.time},"${i.name}",${i.qty},${i.price},${t.method},${t.total}\n`;
+  }));
+  const blob = new Blob([csv], {type: 'text/csv'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'rekap-kasir-bazaar.csv';
+  a.click();
+  showToast('Rekap CSV terunduh');
+}
+function sendWA(){
+  const total = txns.reduce((s, t) => s + t.total, 0);
+  const msg = `Halo! Rekap penjualan KasirBazaar hari ini:%0A• Omzet: ${fmt(total)}%0A• Transaksi: ${txns.length}%0A• Item terjual: ${txns.reduce((s, t) => s + t.items.reduce((a, i) => a + i.qty, 0), 0)}`;
+  window.open('https://wa.me/' + WA_NUMBER + '?text=' + msg, '_blank');
+}
+function resetDay(){
+  if (!confirm('Hapus semua transaksi hari ini?')) return;
+  txns = []; saveTx(); renderStats(); renderHistory();
+}
+renderProducts(); renderCart(); renderStats(); renderHistory();
+</script>
+</body>
+</html>
