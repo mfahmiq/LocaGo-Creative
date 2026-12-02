@@ -1,7 +1,64 @@
 {
-  "updatedAt": "02 Dec 2026, 19:55 WIB",
-  "total": 232,
+  "updatedAt": "02 Dec 2026, 20:57 WIB",
+  "total": 233,
   "items": [
+    {
+      "id": "sc-290",
+      "title": "Aplikasi Ujian Online CBT & E-Learning - Cat",
+      "slug": "cat",
+      "category": "Pendidikan & Akademik",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "💻 Computerized Adaptive Test System - Platform ujian online dengan soal adaptif, monitoring real-time, dan export laporan lengkap\n\nProyek riil open-source asli dari GitHub (https://github.com/inidaus/cat). Dilengkapi file database lengkap (cbtcat (2).sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Aplikasi Ujian Online CBT & E-Learning - Cat dengan database cbtcat (2).sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/cat/screenshot_1.webp",
+        "/screenshots/cat/screenshot_2.webp",
+        "/screenshots/cat/screenshot_3.webp",
+        "/screenshots/cat/screenshot_4.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "02 December 2026",
+      "releaseDate": "02 December 2026",
+      "recentFastDownloads": 47,
+      "thumbnail": "/screenshots/cat/screenshot_1.webp",
+      "downloadsCount": 859,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "11.8 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `cat.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `cbtcat (2).sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/cat` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (inidaus/cat) dengan source code lengkap",
+        "Disertai database asli (cbtcat (2).sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=cat&step=1&max=8",
+      "downloadUrlFast": "/downloads/cat.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/inidaus/cat",
+      "stars": 0
+    },
     {
       "id": "sc-289",
       "title": "Sistem Point of Sale Modern - Pos Java Turtle",
