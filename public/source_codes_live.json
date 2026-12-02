@@ -1,7 +1,63 @@
 {
-  "updatedAt": "02 Dec 2026, 15:02 WIB",
-  "total": 230,
+  "updatedAt": "02 Dec 2026, 16:59 WIB",
+  "total": 231,
   "items": [
+    {
+      "id": "sc-288",
+      "title": "Comprehensive School Management System - Educore School Management",
+      "slug": "educore-school-management",
+      "category": "Pendidikan & Akademik",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "A PHP and MySQL-based school management system featuring role-based portals for students, teachers, administrators, and registrar staff, with academic records, class management, and school administration tools.\n\nProyek riil open-source asli dari GitHub (https://github.com/armanali850-rgb/EduCore-School-Management). Dilengkapi file database lengkap (website.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Comprehensive School Management System - Educore School Management dengan database website.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/educore-school-management/screenshot_1.webp",
+        "/screenshots/educore-school-management/screenshot_2.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "02 December 2026",
+      "releaseDate": "02 December 2026",
+      "recentFastDownloads": 56,
+      "thumbnail": "/screenshots/educore-school-management/screenshot_1.webp",
+      "downloadsCount": 750,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "19.4 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `educore-school-management.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `website.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/educore-school-management` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (armanali850-rgb/EduCore-School-Management) dengan source code lengkap",
+        "Disertai database asli (website.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=educore-school-management&step=1&max=8",
+      "downloadUrlFast": "/downloads/educore-school-management.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/armanali850-rgb/EduCore-School-Management",
+      "stars": 0
+    },
     {
       "id": "sc-287",
       "title": "Aplikasi Ujian Online CBT & E-Learning - Ujian Online Siswa",
