@@ -1,0 +1,44 @@
+PANDUAN — KASIRKU (Kasir + Pembukuan UMKM)
+============================================
+Aplikasi kasir + pembukuan "KasirKu" — PROTOTYPE CONTOH.
+Source code gratis by LocaGo Creative (locagocreative.my.id).
+
+Dibuat sebagai prototype untuk UMKM yang butuh aplikasi kasir sekaligus
+pembukuan sederhana (contoh: bingung pembukuan, uang masuk-keluar tidak
+kehitung). Semua nama, produk, harga, dan nomor WhatsApp di file ini
+semuanya CONTOH (placeholder). Ganti dengan data usahamu sendiri
+mengikuti panduan di bawah — atau minta LocaGo Creative merapikannya
+sesuai maumu.
+
+CARA MEMBUKA
+------------
+1. Double-click file index.html — aplikasi langsung terbuka di browser.
+   (Tidak perlu install apa pun.)
+2. Atau upload file index.html ke hosting statis apa pun
+   (Netlify, Vercel, GitHub Pages, Niagahoster, dll).
+
+FITUR
+-----
+- 12 produk contoh (sembako, minuman, snack, perawatan) dengan filter kategori
+- Keranjang kasir: tambah/kurangi jumlah, total bayar otomatis
+- Metode bayar Tunai / QRIS / Transfer
+- Pembukuan otomatis: setiap penjualan tercatat sebagai pemasukan
+- Catat pemasukan/pengeluaran manual (belanja bahan, listrik, modal, dll)
+- Saldo kas, total pemasukan, total pengeluaran, dan laba — terhitung otomatis
+- Buku kas (tabel uang masuk/keluar) + laporan 7 hari terakhir (grafik batang)
+- Export pembukuan ke spreadsheet (CSV)
+- Data tersimpan di browser (localStorage) — jalan offline, tanpa server, tanpa langganan bulanan
+
+CARA MENYESUAIKAN (edit file index.html dengan Notepad / VS Code)
+-----------------------------------------------------------------
+- Nama toko & nomor WhatsApp : cari WA_NUMBER = "6281234567941" di bagian bawah file, ganti dengan nomor WA kamu (format: 62 + nomor).
+- Produk & harga : cari bagian const PRODUCTS = [ ... ] lalu ubah name, price, desc, emoji, dan cat (kategori).
+- Kategori produk : cari tombol-tombol di <div id="catTabs"> dan sesuaikan dengan kategorimu.
+- Warna tema : cari tailwind.config di <head> (warna biru).
+
+CATATAN
+-------
+- Gambar hero memakai URL Unsplash — butuh internet saat pertama dibuka.
+- Semua data transaksi & pembukuan hanya tersimpan di browser perangkatmu.
+- Bebas dipakai & dimodifikasi untuk usahamu. Dilarang dijual kembali
+  sebagai produk berbayar tanpa izin LocaGo Creative.

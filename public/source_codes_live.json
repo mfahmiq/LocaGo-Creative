@@ -1,7 +1,58 @@
 {
  "updatedAt": "2 Desember 2026",
- "total": 228,
+ "total": 229,
  "items": [
+  {
+   "id": "sc-286",
+   "title": "KasirKu — Kasir + Pembukuan UMKM",
+   "slug": "kasir-pembukuan-umkm",
+   "category": "Website AI Studio",
+   "techStack": [
+    "HTML",
+    "Tailwind CSS",
+    "JavaScript"
+   ],
+   "description": "Aplikasi kasir + pembukuan UMKM siap pakai: 12 produk contoh (sembako, minuman, snack, perawatan) dengan filter kategori, keranjang kasir + total otomatis, metode bayar Tunai/QRIS/Transfer, dan pembukuan otomatis — setiap penjualan tercatat sebagai pemasukan, belanja bahan dan biaya lain dicatat sebagai pengeluaran, saldo kas dan laba terhitung otomatis, dilengkapi buku kas, laporan 7 hari terakhir, dan export pembukuan ke spreadsheet (CSV). Data tersimpan di browser — tanpa langganan bulanan, tanpa server.\n\nDibuat sebagai prototype untuk prospek @novnasrul (UMKM tanya aplikasi kasir, bingung pembukuan) — semua nama, produk, harga, dan kontak masih contoh, ganti dengan data asli mengikuti PANDUAN.txt.\n\nLihat demo live di /ai-studio/kasir-pembukuan-umkm/ — download ZIP, ekstrak, lalu buka index.html atau upload ke hosting statis apa pun. Panduan penyesuaian ada di PANDUAN.txt di dalam ZIP.",
+   "shortDesc": "Kasir + pembukuan UMKM: keranjang + total otomatis, penjualan jadi pemasukan, catat pengeluaran, saldo & laba otomatis, buku kas + laporan 7 hari, export CSV.",
+   "howItWorks": "Website statis satu file HTML (Tailwind CSS + JavaScript). Keranjang, pembukuan, buku kas, dan laporan berjalan sepenuhnya di browser pengunjung; data tersimpan di perangkat (localStorage) tanpa server.",
+   "requirements": "Browser modern apa pun. Tidak perlu server, database, atau instalasi — cukup buka index.html.",
+   "screenshots": [
+    "/screenshots/kasir-pembukuan-umkm/screenshot_1.webp"
+   ],
+   "defaultCredentials": [],
+   "updatedAt": "2 Desember 2026",
+   "releaseDate": "2 Desember 2026",
+   "recentFastDownloads": 0,
+   "thumbnail": "/screenshots/kasir-pembukuan-umkm/screenshot_1.webp",
+   "downloadsCount": 0,
+   "rating": 4.9,
+   "isPopular": true,
+   "isFree": true,
+   "hasDatabase": false,
+   "databaseType": "",
+   "fileSize": "7 KB",
+   "tutorialSteps": [
+    "Download berkas `kasir-pembukuan-umkm.zip` dari tombol download.",
+    "Ekstrak berkas ZIP ke folder di komputermu.",
+    "Buka file `index.html` dengan double-click — website langsung tampil di browser.",
+    "Untuk online: upload file `index.html` ke hosting statis (Netlify, Vercel, GitHub Pages, atau hosting apa pun).",
+    "Sesuaikan nama, nomor WhatsApp, harga, dan konten mengikuti `PANDUAN.txt` di dalam ZIP."
+   ],
+   "keyFeatures": [
+    "12 produk contoh + filter kategori",
+    "Keranjang kasir + total otomatis",
+    "Pembukuan otomatis: penjualan jadi pemasukan",
+    "Catat pengeluaran + saldo kas & laba otomatis",
+    "Buku kas + laporan 7 hari + export CSV"
+   ],
+   "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=kasir-pembukuan-umkm&step=1&max=8",
+   "downloadUrlFast": "/downloads/kasir-pembukuan-umkm.zip",
+   "driveUrl": "",
+   "githubRepo": "",
+   "stars": 0,
+   "zipBytes": 7802,
+   "demoUrl": "/ai-studio/kasir-pembukuan-umkm/"
+  },
   {
    "id": "sc-285",
    "title": "KasirBazaar — Kasir Tenant Bazaar Realtime",

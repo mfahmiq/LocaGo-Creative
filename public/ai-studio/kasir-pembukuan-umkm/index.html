@@ -1,0 +1,346 @@
+<!-- Source Code Gratis by LocaGo Creative (locagocreative.my.id) -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KasirKu — Kasir + Pembukuan UMKM | Uang Masuk-Keluar Kelihatan Jelas</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { serif: ['"Playfair Display"','serif'], sans: ['Poppins','sans-serif'] }, colors: { brand: {900:'#1e3a8a',800:'#1e40af',700:'#1d4ed8',cream:'#eff6ff',gold:'#f59e0b'} } } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .menu-card{transition:transform .25s ease, box-shadow .25s ease}
+  .menu-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
+  .toast{transition:opacity .3s ease, transform .3s ease}
+  .tab-active{background:#1d4ed8!important;color:#fff!important}
+  .pay-active{background:#1d4ed8!important;color:#fff!important;border-color:#1d4ed8!important}
+</style>
+</head>
+<body class="font-sans bg-blue-50 text-stone-900">
+<header class="sticky top-0 z-50 text-white shadow-lg" style="background:#1e40af">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2"><span class="text-2xl">🧾</span><span class="font-serif font-bold text-xl tracking-wide">KasirKu</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#produk" class="hover:text-blue-200">Produk</a>
+      <a href="#kasir" class="hover:text-blue-200">Kasir</a>
+      <a href="#pembukuan" class="hover:text-blue-200">Pembukuan</a>
+      <a href="#laporan" class="hover:text-blue-200">Laporan</a>
+    </nav>
+    <a href="#kasir" class="bg-amber-400 hover:bg-amber-300 text-amber-950 font-semibold text-sm px-4 py-2 rounded-full">Buka Kasir</a>
+  </div>
+</header>
+
+<section class="relative">
+  <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&q=80" alt="Pembayaran di kasir toko" class="w-full h-72 md:h-96 object-cover">
+  <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end">
+    <div class="max-w-6xl mx-auto px-4 pb-8 w-full text-white">
+      <h1 class="font-serif font-bold text-3xl md:text-5xl leading-tight">Kasir + Pembukuan UMKM, Satu Tempat.</h1>
+      <p class="mt-2 text-blue-100 max-w-2xl">Bingung pembukuan? Setiap penjualan langsung tercatat sebagai pemasukan, belanja bahan tercatat sebagai pengeluaran — saldo dan laba kelihatan jelas tanpa spreadsheet yang ribet. Tanpa langganan bulanan.</p>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <a href="#kasir" class="bg-amber-400 hover:bg-amber-300 text-amber-950 font-semibold px-5 py-2.5 rounded-full text-sm">Mulai Jualan</a>
+        <a href="#pembukuan" class="bg-white/15 hover:bg-white/25 backdrop-blur font-semibold px-5 py-2.5 rounded-full text-sm">Lihat Pembukuan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ringkasan keuangan -->
+<section id="pembukuan" class="max-w-6xl mx-auto px-4 -mt-6 relative z-10">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="bg-white rounded-2xl shadow p-4 text-center">
+      <p class="text-xs text-stone-500 font-medium">Saldo Kas</p>
+      <p id="saldoKas" class="text-xl md:text-2xl font-bold text-blue-700 mt-1">Rp0</p>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-4 text-center">
+      <p class="text-xs text-stone-500 font-medium">Pemasukan</p>
+      <p id="statIn" class="text-xl md:text-2xl font-bold text-emerald-600 mt-1">Rp0</p>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-4 text-center">
+      <p class="text-xs text-stone-500 font-medium">Pengeluaran</p>
+      <p id="statOut" class="text-xl md:text-2xl font-bold text-rose-600 mt-1">Rp0</p>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-4 text-center">
+      <p class="text-xs text-stone-500 font-medium">Laba</p>
+      <p id="statProfit" class="text-xl md:text-2xl font-bold text-blue-700 mt-1">Rp0</p>
+    </div>
+  </div>
+  <p class="text-center text-xs text-stone-500 mt-3">Semua angka dihitung otomatis dari penjualan + catatan pemasukan/pengeluaran di bawah — tidak perlu dihitung manual lagi.</p>
+</section>
+
+<!-- Produk + Kasir -->
+<section id="produk" class="max-w-6xl mx-auto px-4 py-10">
+  <h2 class="font-serif font-bold text-2xl md:text-3xl">Produk Jualan</h2>
+  <p class="text-stone-600 mt-1 text-sm">Klik tombol + untuk masukin ke keranjang kasir. Harga dan produk contoh — ganti sesuai daganganmu di PANDUAN.txt.</p>
+  <div class="flex flex-wrap gap-2 mt-4" id="catTabs">
+    <button data-cat="Semua" onclick="filterCat('Semua')" class="tab-active px-4 py-1.5 rounded-full text-sm border border-blue-700 font-medium">Semua</button>
+    <button data-cat="Sembako" onclick="filterCat('Sembako')" class="px-4 py-1.5 rounded-full text-sm border border-blue-700 font-medium">Sembako</button>
+    <button data-cat="Minuman" onclick="filterCat('Minuman')" class="px-4 py-1.5 rounded-full text-sm border border-blue-700 font-medium">Minuman</button>
+    <button data-cat="Snack" onclick="filterCat('Snack')" class="px-4 py-1.5 rounded-full text-sm border border-blue-700 font-medium">Snack</button>
+    <button data-cat="Perawatan" onclick="filterCat('Perawatan')" class="px-4 py-1.5 rounded-full text-sm border border-blue-700 font-medium">Perawatan</button>
+  </div>
+  <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt-5"></div>
+</section>
+
+<section id="kasir" class="max-w-6xl mx-auto px-4 pb-10">
+  <div class="grid md:grid-cols-5 gap-6">
+    <div class="md:col-span-3 bg-white rounded-2xl shadow p-5">
+      <h2 class="font-serif font-bold text-2xl">Keranjang Kasir</h2>
+      <div id="cartList" class="mt-4 space-y-3 text-sm"><p class="text-stone-500">Keranjang masih kosong. Pilih produk di atas dulu ya.</p></div>
+      <div class="border-t mt-5 pt-4 flex items-center justify-between">
+        <span class="font-semibold">Total Bayar</span>
+        <span id="cartTotal" class="text-2xl font-bold text-blue-700">Rp0</span>
+      </div>
+      <p class="text-xs text-stone-500 mt-1">Metode bayar:</p>
+      <div class="flex flex-wrap gap-2 mt-2">
+        <button onclick="setPay('Tunai')" id="payTunai" class="pay-active px-4 py-2 rounded-full text-sm border border-stone-300 font-medium">💵 Tunai</button>
+        <button onclick="setPay('QRIS')" id="payQRIS" class="px-4 py-2 rounded-full text-sm border border-stone-300 font-medium">📱 QRIS</button>
+        <button onclick="setPay('Transfer')" id="payTransfer" class="px-4 py-2 rounded-full text-sm border border-stone-300 font-medium">🏦 Transfer</button>
+      </div>
+      <button onclick="checkout()" class="mt-5 w-full bg-blue-700 hover:bg-blue-800 text-white font-semibold py-3 rounded-xl">✅ Selesaikan Transaksi</button>
+      <p id="checkoutMsg" class="text-sm text-emerald-700 font-medium mt-3 text-center"></p>
+      <p class="text-xs text-stone-500 mt-2 text-center">Setiap transaksi berhasil otomatis tercatat sebagai pemasukan di pembukuan.</p>
+    </div>
+    <div class="md:col-span-2 space-y-6">
+      <div class="bg-white rounded-2xl shadow p-5">
+        <h3 class="font-bold text-lg">Catat Pemasukan / Pengeluaran</h3>
+        <p class="text-sm text-stone-600 mt-1">Belanja bahan, bayar listrik, modal tambahan — catat di sini, saldo langsung kehitung.</p>
+        <input id="ledDesc" type="text" placeholder="Keterangan, cth: Belanja beras 10kg" class="mt-3 w-full border rounded-lg px-3 py-2 text-sm">
+        <input id="ledAmount" type="number" min="0" placeholder="Jumlah (Rp)" class="mt-2 w-full border rounded-lg px-3 py-2 text-sm">
+        <div class="flex gap-2 mt-2">
+          <select id="ledType" class="border rounded-lg px-3 py-2 text-sm flex-1">
+            <option value="out">Pengeluaran</option>
+            <option value="in">Pemasukan</option>
+          </select>
+          <button onclick="addLedger()" class="bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-4 py-2 rounded-lg">Catat</button>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-5">
+        <h3 class="font-bold text-lg">Kenapa pembukuan jadi gampang?</h3>
+        <ul class="mt-3 space-y-2 text-sm text-stone-700">
+          <li>💰 <b>Uang masuk &amp; keluar tercatat otomatis</b> — tidak ada lagi yang lupa kehitung.</li>
+          <li>📊 <b>Laba kelihatan langsung</b> — pemasukan dikurangi pengeluaran, tanpa rumus.</li>
+          <li>📥 <b>Export spreadsheet (CSV)</b> — rekap bulanan tinggal diunduh.</li>
+          <li>🔒 <b>Tanpa langganan bulanan</b> — data tersimpan di perangkatmu sendiri.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Buku kas + laporan -->
+<section id="laporan" class="max-w-6xl mx-auto px-4 pb-12">
+  <div class="grid md:grid-cols-2 gap-6">
+    <div>
+      <h2 class="font-serif font-bold text-2xl">Buku Kas</h2>
+      <div class="bg-white rounded-2xl shadow mt-4 overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead><tr class="text-left border-b bg-blue-50"><th class="px-4 py-3">Waktu</th><th class="px-4 py-3">Keterangan</th><th class="px-4 py-3 text-right">Masuk</th><th class="px-4 py-3 text-right">Keluar</th></tr></thead>
+          <tbody id="ledgerBody"><tr><td colspan="4" class="px-4 py-4 text-stone-500 text-center">Belum ada catatan.</td></tr></tbody>
+        </table>
+      </div>
+      <div class="flex flex-wrap gap-2 mt-3">
+        <button onclick="exportCSV()" class="bg-stone-900 hover:bg-stone-700 text-white text-sm font-semibold px-4 py-2 rounded-full">⬇️ Export Pembukuan (CSV)</button>
+        <button onclick="resetAll()" class="text-xs text-stone-500 underline px-2 py-2">Reset semua data</button>
+      </div>
+    </div>
+    <div>
+      <h2 class="font-serif font-bold text-2xl">Laporan 7 Hari Terakhir</h2>
+      <div class="bg-white rounded-2xl shadow mt-4 p-5">
+        <div id="chartBars" class="flex items-end gap-2 h-40"></div>
+        <div id="chartLabels" class="flex gap-2 mt-2 text-[11px] text-stone-500 text-center"></div>
+        <p class="text-xs text-stone-500 mt-4">Batang hijau = pemasukan, batang merah = pengeluaran per hari. Data contoh akan terisi begitu ada transaksi atau catatan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t bg-white">
+  <div class="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-stone-500">
+    <p class="font-semibold text-stone-700">KasirKu — Kasir + Pembukuan UMKM</p>
+    <p class="mt-1">Prototype kasar oleh LocaGo Creative — sesuaikan nama, produk, harga &amp; nomor WA mengikuti PANDUAN.txt di dalam ZIP. Tanpa langganan bulanan, tanpa server.</p>
+    <p class="mt-2 text-xs">Source Code Gratis by LocaGo Creative · locagocreative.my.id</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 bg-stone-900 text-white text-sm px-5 py-3 rounded-full shadow-lg opacity-0 pointer-events-none">Ditambahkan ke keranjang</div>
+
+<script>
+const WA_NUMBER = '6281234567941';
+const PRODUCTS = [
+  {id:1, name:'Beras Premium 5kg', desc:'Beras pulen, kemasan 5kg', price:65000, emoji:'🌾', cat:'Sembako'},
+  {id:2, name:'Minyak Goreng 2L', desc:'Minyak goreng jernih, 2 liter', price:38000, emoji:'🍶', cat:'Sembako'},
+  {id:3, name:'Gula Pasir 1kg', desc:'Gula pasir putih, 1kg', price:17500, emoji:'🧂', cat:'Sembako'},
+  {id:4, name:'Kopi Sachet (isi 10)', desc:'Kopi instan, 1 renceng isi 10', price:12000, emoji:'☕', cat:'Minuman'},
+  {id:5, name:'Mie Instan', desc:'Mie instan goreng/kuah', price:3500, emoji:'🍜', cat:'Snack'},
+  {id:6, name:'Sabun Mandi', desc:'Sabun batang, wangi segar', price:8000, emoji:'🧼', cat:'Perawatan'},
+  {id:7, name:'Sampo Sachet', desc:'Sampo sachet, 1 pcs', price:1000, emoji:'🧴', cat:'Perawatan'},
+  {id:8, name:'Susu UHT 1L', desc:'Susu UHT full cream 1 liter', price:15000, emoji:'🥛', cat:'Minuman'},
+  {id:9, name:'Teh Celup (isi 25)', desc:'Teh celup, 1 kotak isi 25', price:9000, emoji:'🍵', cat:'Minuman'},
+  {id:10, name:'Snack Chiki', desc:'Snack ringan, kemasan besar', price:6000, emoji:'🍿', cat:'Snack'},
+  {id:11, name:'Air Mineral 600ml', desc:'Air mineral botol 600ml', price:4000, emoji:'💧', cat:'Minuman'},
+  {id:12, name:'Roti Sobek', desc:'Roti sobek cokelat, fresh', price:20000, emoji:'🍞', cat:'Snack'}
+];
+let cart = {};
+let payMethod = 'Tunai';
+let activeCat = 'Semua';
+let ledger = [];
+try { ledger = JSON.parse(localStorage.getItem('kasirKuLedger') || '[]'); } catch(e) { ledger = []; }
+
+function fmt(n){ return 'Rp' + n.toLocaleString('id-ID'); }
+function saveLedger(){ try { localStorage.setItem('kasirKuLedger', JSON.stringify(ledger)); } catch(e){} }
+function todayStr(d){ return d.toISOString().slice(0, 10); }
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.style.opacity = '1'; t.style.transform = 'translate(-50%, 0)';
+  setTimeout(()=>{ t.style.opacity = '0'; }, 1800);
+}
+function renderProducts(){
+  const grid = document.getElementById('productGrid');
+  const list = PRODUCTS.filter(p => activeCat === 'Semua' || p.cat === activeCat);
+  grid.innerHTML = list.map(p => `
+    <div class="menu-card bg-white rounded-2xl shadow p-4 flex flex-col">
+      <div class="text-4xl">${p.emoji}</div>
+      <h3 class="font-semibold mt-2">${p.name}</h3>
+      <p class="text-xs text-stone-500 flex-1">${p.desc}</p>
+      <p class="font-bold text-blue-700 mt-2">${fmt(p.price)}</p>
+      <button onclick="addToCart(${p.id})" class="mt-2 bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold py-2 rounded-full">+ Tambah</button>
+    </div>`).join('');
+  document.querySelectorAll('#catTabs button').forEach(b => {
+    b.classList.toggle('tab-active', b.dataset.cat === activeCat);
+  });
+}
+function filterCat(c){ activeCat = c; renderProducts(); }
+function addToCart(id){
+  cart[id] = (cart[id] || 0) + 1;
+  renderCart();
+  const p = PRODUCTS.find(x => x.id === id);
+  showToast(p.name + ' ditambahkan');
+}
+function changeQty(id, d){
+  cart[id] = (cart[id] || 0) + d;
+  if (cart[id] <= 0) delete cart[id];
+  renderCart();
+}
+function cartTotal(){
+  return Object.entries(cart).reduce((s, [id, q]) => s + PRODUCTS.find(p => p.id == id).price * q, 0);
+}
+function renderCart(){
+  const list = document.getElementById('cartList');
+  const entries = Object.entries(cart);
+  if (!entries.length) {
+    list.innerHTML = '<p class="text-stone-500">Keranjang masih kosong. Pilih produk di atas dulu ya.</p>';
+  } else {
+    list.innerHTML = entries.map(([id, q]) => {
+      const p = PRODUCTS.find(x => x.id == id);
+      return `<div class="flex items-center justify-between gap-2 border-b pb-2">
+        <div><p class="font-medium">${p.emoji} ${p.name}</p><p class="text-xs text-stone-500">${fmt(p.price)} / pcs</p></div>
+        <div class="flex items-center gap-2">
+          <button onclick="changeQty(${p.id},-1)" class="w-7 h-7 rounded-full border font-bold">−</button>
+          <span class="font-semibold w-5 text-center">${q}</span>
+          <button onclick="changeQty(${p.id},1)" class="w-7 h-7 rounded-full border font-bold">+</button>
+        </div>
+        <p class="font-semibold w-24 text-right">${fmt(p.price * q)}</p>
+      </div>`;
+    }).join('');
+  }
+  document.getElementById('cartTotal').textContent = fmt(cartTotal());
+}
+function setPay(m){
+  payMethod = m;
+  ['Tunai','QRIS','Transfer'].forEach(x => {
+    document.getElementById('pay' + x).classList.toggle('pay-active', x === m);
+  });
+}
+function checkout(){
+  const total = cartTotal();
+  if (!total) { showToast('Keranjang masih kosong'); return; }
+  const items = Object.entries(cart).map(([id, q]) => {
+    const p = PRODUCTS.find(x => x.id == id);
+    return {name: p.name, qty: q, price: p.price};
+  });
+  const code = 'KSR-' + Math.random().toString(36).slice(2, 8).toUpperCase();
+  const now = new Date();
+  ledger.push({date: todayStr(now), time: now.toLocaleTimeString('id-ID', {hour:'2-digit', minute:'2-digit'}),
+    desc: 'Penjualan ' + code + ' (' + items.map(i => i.qty + '× ' + i.name).join(', ') + ')',
+    type: 'in', amount: total});
+  saveLedger();
+  cart = {};
+  document.getElementById('checkoutMsg').textContent = 'Transaksi ' + code + ' berhasil — ' + fmt(total) + ' (' + payMethod + '), tercatat sebagai pemasukan.';
+  renderCart(); renderBooks();
+  showToast('Transaksi berhasil disimpan');
+}
+function addLedger(){
+  const desc = document.getElementById('ledDesc').value.trim();
+  const amount = parseInt(document.getElementById('ledAmount').value || '0', 10) || 0;
+  const type = document.getElementById('ledType').value;
+  if (!desc || !amount) { showToast('Isi keterangan dan jumlah dulu'); return; }
+  const now = new Date();
+  ledger.push({date: todayStr(now), time: now.toLocaleTimeString('id-ID', {hour:'2-digit', minute:'2-digit'}),
+    desc, type, amount});
+  saveLedger();
+  document.getElementById('ledDesc').value = '';
+  document.getElementById('ledAmount').value = '';
+  renderBooks();
+  showToast('Catatan tersimpan');
+}
+function renderBooks(){
+  const totalIn = ledger.filter(e => e.type === 'in').reduce((s, e) => s + e.amount, 0);
+  const totalOut = ledger.filter(e => e.type === 'out').reduce((s, e) => s + e.amount, 0);
+  document.getElementById('saldoKas').textContent = fmt(totalIn - totalOut);
+  document.getElementById('statIn').textContent = fmt(totalIn);
+  document.getElementById('statOut').textContent = fmt(totalOut);
+  document.getElementById('statProfit').textContent = fmt(totalIn - totalOut);
+  const tb = document.getElementById('ledgerBody');
+  if (!ledger.length) {
+    tb.innerHTML = '<tr><td colspan="4" class="px-4 py-4 text-stone-500 text-center">Belum ada catatan.</td></tr>';
+  } else {
+    tb.innerHTML = ledger.slice().reverse().map(e => `<tr class="border-b">
+      <td class="px-4 py-3">${e.time}</td>
+      <td class="px-4 py-3">${e.desc}</td>
+      <td class="px-4 py-3 text-right font-semibold ${e.type === 'in' ? 'text-emerald-600' : ''}">${e.type === 'in' ? fmt(e.amount) : '—'}</td>
+      <td class="px-4 py-3 text-right font-semibold ${e.type === 'out' ? 'text-rose-600' : ''}">${e.type === 'out' ? fmt(e.amount) : '—'}</td>
+    </tr>`).join('');
+  }
+  renderChart();
+}
+function renderChart(){
+  const days = [];
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(Date.now() - i * 86400000);
+    days.push({key: todayStr(d), label: d.toLocaleDateString('id-ID', {weekday: 'short'})});
+  }
+  const perDay = days.map(d => ({
+    label: d.label,
+    inn: ledger.filter(e => e.date === d.key && e.type === 'in').reduce((s, e) => s + e.amount, 0),
+    out: ledger.filter(e => e.date === d.key && e.type === 'out').reduce((s, e) => s + e.amount, 0)
+  }));
+  const max = Math.max(1, ...perDay.flatMap(d => [d.inn, d.out]));
+  document.getElementById('chartBars').innerHTML = perDay.map(d => `
+    <div class="flex-1 flex items-end justify-center gap-1 h-full">
+      <div class="w-1/2 bg-emerald-500 rounded-t" style="height:${Math.max(2, d.inn / max * 100)}%" title="Masuk ${fmt(d.inn)}"></div>
+      <div class="w-1/2 bg-rose-400 rounded-t" style="height:${Math.max(2, d.out / max * 100)}%" title="Keluar ${fmt(d.out)}"></div>
+    </div>`).join('');
+  document.getElementById('chartLabels').innerHTML = perDay.map(d => `<div class="flex-1">${d.label}</div>`).join('');
+}
+function exportCSV(){
+  if (!ledger.length) { showToast('Belum ada catatan untuk diexport'); return; }
+  let csv = 'Tanggal,Waktu,Keterangan,Jenis,Jumlah\n';
+  ledger.forEach(e => { csv += `${e.date},${e.time},"${e.desc}",${e.type === 'in' ? 'Pemasukan' : 'Pengeluaran'},${e.amount}\n`; });
+  const blob = new Blob([csv], {type: 'text/csv'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'pembukuan-umkm.csv';
+  a.click();
+  showToast('Pembukuan CSV terunduh');
+}
+function resetAll(){
+  if (!confirm('Hapus semua catatan pembukuan?')) return;
+  ledger = []; saveLedger(); renderBooks();
+}
+renderProducts(); renderCart(); renderBooks();
+</script>
+</body>
+</html>
