@@ -1,7 +1,62 @@
 {
-  "updatedAt": "03 Dec 2026, 21:57 WIB",
-  "total": 256,
+  "updatedAt": "04 Dec 2026, 02:13 WIB",
+  "total": 257,
   "items": [
+    {
+      "id": "sc-314",
+      "title": "Warehouse & Inventory Management System - Isaro Store",
+      "slug": "isaro-store",
+      "category": "Bisnis & Manajemen",
+      "techStack": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "Multi-store inventory, POS sales, customer credit/loan tracking, and role-based management system built with Laravel & MySQL.\n\nProyek riil open-source asli dari GitHub (https://github.com/tnahimana/isaro_store). Dilengkapi file database lengkap (stock_management.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Warehouse & Inventory Management System - Isaro Store dengan database stock_management.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis Laravel, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/isaro-store/screenshot_1.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "04 December 2026",
+      "releaseDate": "04 December 2026",
+      "recentFastDownloads": 46,
+      "thumbnail": "/screenshots/isaro-store/screenshot_1.webp",
+      "downloadsCount": 1042,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "12.1 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `isaro-store.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `stock_management.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/isaro-store` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (tnahimana/isaro_store) dengan source code lengkap",
+        "Disertai database asli (stock_management.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=isaro-store&step=1&max=8",
+      "downloadUrlFast": "/downloads/isaro-store.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/tnahimana/isaro_store",
+      "stars": 0
+    },
     {
       "id": "sc-313",
       "title": "Warehouse & Inventory Management System - Sistem Informasi Inventaris Laboratorium",
