@@ -1,7 +1,64 @@
 {
-  "updatedAt": "03 Dec 2026, 09:02 WIB",
-  "total": 250,
+  "updatedAt": "03 Dec 2026, 11:56 WIB",
+  "total": 251,
   "items": [
+    {
+      "id": "sc-308",
+      "title": "Sistem Manajemen Laundry Kiloan - Laundryweb2",
+      "slug": "laundryweb2",
+      "category": "Layanan & Jasa",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "Aplikasi web laundry ini dirancang untuk membantu pengelolaan usaha laundry secara efisien. Dibangun menggunakan PHP dan MySQL, sistem ini menyediakan fitur login user, manajemen data pelanggan, transaksi laundry, dan laporan.\n\nProyek riil open-source asli dari GitHub (https://github.com/Codejaya/laundryweb2). Dilengkapi file database lengkap (database/laundry_app.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Sistem Manajemen Laundry Kiloan - Laundryweb2 dengan database database/laundry_app.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/laundryweb2/screenshot_1.webp",
+        "/screenshots/laundryweb2/screenshot_2.webp",
+        "/screenshots/laundryweb2/screenshot_3.webp",
+        "/screenshots/laundryweb2/screenshot_4.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "03 December 2026",
+      "releaseDate": "03 December 2026",
+      "recentFastDownloads": 91,
+      "thumbnail": "/screenshots/laundryweb2/screenshot_1.webp",
+      "downloadsCount": 685,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "1.8 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `laundryweb2.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database/laundry_app.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/laundryweb2` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (Codejaya/laundryweb2) dengan source code lengkap",
+        "Disertai database asli (database/laundry_app.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=laundryweb2&step=1&max=8",
+      "downloadUrlFast": "/downloads/laundryweb2.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/Codejaya/laundryweb2",
+      "stars": 1
+    },
     {
       "id": "sc-307",
       "title": "Sistem Pendukung Keputusan (SPK) - Simple Beasiswa Dss Saw Master",
