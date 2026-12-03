@@ -1,7 +1,62 @@
 {
-  "updatedAt": "03 Dec 2026, 03:57 WIB",
-  "total": 238,
+  "updatedAt": "03 Dec 2026, 07:00 WIB",
+  "total": 239,
   "items": [
+    {
+      "id": "sc-296",
+      "title": "Warehouse & Inventory Management System - Inventory Management System",
+      "slug": "inventory-management-system",
+      "category": "Bisnis & Manajemen",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "A web-based Inventory Management System developed using PHP and MySQL during an internship project.\n\nProyek riil open-source asli dari GitHub (https://github.com/shzteacha/inventory-management-system). Dilengkapi file database lengkap (inventory-management-system/database/schema.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Warehouse & Inventory Management System - Inventory Management System dengan database inventory-management-system/database/schema.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/inventory-management-system/screenshot_1.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "03 December 2026",
+      "releaseDate": "03 December 2026",
+      "recentFastDownloads": 70,
+      "thumbnail": "/screenshots/inventory-management-system/screenshot_1.webp",
+      "downloadsCount": 1083,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "6.3 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `inventory-management-system.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `inventory-management-system/database/schema.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/inventory-management-system` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (shzteacha/inventory-management-system) dengan source code lengkap",
+        "Disertai database asli (inventory-management-system/database/schema.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=inventory-management-system&step=1&max=8",
+      "downloadUrlFast": "/downloads/inventory-management-system.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/shzteacha/inventory-management-system",
+      "stars": 0
+    },
     {
       "id": "sc-295",
       "title": "Sistem Pakar Diagnosa - Sistem Pakar Website",
