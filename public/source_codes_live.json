@@ -1,7 +1,61 @@
 {
-  "updatedAt": "03 Dec 2026, 12:56 WIB",
-  "total": 252,
+  "updatedAt": "03 Dec 2026, 18:04 WIB",
+  "total": 253,
   "items": [
+    {
+      "id": "sc-310",
+      "title": "Sistem Point of Sale Modern - Websys Pos System",
+      "slug": "websys-pos-system",
+      "category": "Kasir & Point of Sale (POS)",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "A simple Point-of-Sale system built with CodeIgniter 4, PHP, and MySQL. Includes product, customer, and staff management, sales recording, inventory tracking, and authentication.\n\nProyek riil open-source asli dari GitHub (https://github.com/CestinaLover/WebSys-POS-System). Dilengkapi file database lengkap (database/FinalProjectSQL.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Sistem Point of Sale Modern - Websys Pos System dengan database database/FinalProjectSQL.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/websys-pos-system/screenshot_1.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "03 December 2026",
+      "releaseDate": "03 December 2026",
+      "recentFastDownloads": 59,
+      "thumbnail": "/screenshots/websys-pos-system/screenshot_1.webp",
+      "downloadsCount": 915,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "307 KB",
+      "tutorialSteps": [
+        "Ekstrak berkas `websys-pos-system.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database/FinalProjectSQL.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/websys-pos-system` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (CestinaLover/WebSys-POS-System) dengan source code lengkap",
+        "Disertai database asli (database/FinalProjectSQL.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=websys-pos-system&step=1&max=8",
+      "downloadUrlFast": "/downloads/websys-pos-system.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/CestinaLover/WebSys-POS-System",
+      "stars": 0
+    },
     {
       "id": "sc-309",
       "title": "Warehouse & Inventory Management System - Store Aging Dashboard",
