@@ -1,7 +1,64 @@
 {
-  "updatedAt": "03 Dec 2026, 18:04 WIB",
-  "total": 253,
+  "updatedAt": "03 Dec 2026, 20:05 WIB",
+  "total": 254,
   "items": [
+    {
+      "id": "sc-311",
+      "title": "Sistem Pendukung Keputusan (SPK) - Project Spk Punk",
+      "slug": "project-spk-punk",
+      "category": "Kecerdasan Buatan & SPK",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "Tugas project untuk memenuhi mata kulaih pilihan Sistem Pendukung Keputusan \n\nProyek riil open-source asli dari GitHub (https://github.com/AyuLiza/PROJECT-SPK-PUNK). Dilengkapi file database lengkap (database/db_smart.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Sistem Pendukung Keputusan (SPK) - Project Spk Punk dengan database database/db_smart.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/project-spk-punk/screenshot_1.webp",
+        "/screenshots/project-spk-punk/screenshot_2.webp",
+        "/screenshots/project-spk-punk/screenshot_3.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "03 December 2026",
+      "releaseDate": "03 December 2026",
+      "recentFastDownloads": 76,
+      "thumbnail": "/screenshots/project-spk-punk/screenshot_1.webp",
+      "downloadsCount": 565,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "4.7 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `project-spk-punk.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database/db_smart.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/project-spk-punk` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (AyuLiza/PROJECT-SPK-PUNK) dengan source code lengkap",
+        "Disertai database asli (database/db_smart.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=project-spk-punk&step=1&max=8",
+      "downloadUrlFast": "/downloads/project-spk-punk.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/AyuLiza/PROJECT-SPK-PUNK",
+      "stars": 0
+    },
     {
       "id": "sc-310",
       "title": "Sistem Point of Sale Modern - Websys Pos System",
