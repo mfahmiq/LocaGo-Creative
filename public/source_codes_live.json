@@ -1,7 +1,62 @@
 {
-  "updatedAt": "04 Dec 2026, 15:55 WIB",
-  "total": 272,
+  "updatedAt": "04 Dec 2026, 17:56 WIB",
+  "total": 274,
   "items": [
+    {
+      "id": "sc-331",
+      "title": "Sistem Manajemen Laundry Kiloan - Apklaundry Ujikom",
+      "slug": "apklaundry-ujikom",
+      "category": "Layanan & Jasa",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "Aplikasi Pengelolaan Toko Laundry Berbasis Web\n\nProyek riil open-source asli dari GitHub (https://github.com/rahmaliabaani/ApkLaundry-UJIKOM). Dilengkapi file database lengkap (ukk_laundry.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Sistem Manajemen Laundry Kiloan - Apklaundry Ujikom dengan database ukk_laundry.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/apklaundry-ujikom/screenshot_1.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "04 December 2026",
+      "releaseDate": "04 December 2026",
+      "recentFastDownloads": 82,
+      "thumbnail": "/screenshots/apklaundry-ujikom/screenshot_1.webp",
+      "downloadsCount": 1111,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "1.6 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `apklaundry-ujikom.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `ukk_laundry.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/apklaundry-ujikom` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (rahmaliabaani/ApkLaundry-UJIKOM) dengan source code lengkap",
+        "Disertai database asli (ukk_laundry.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=apklaundry-ujikom&step=1&max=8",
+      "downloadUrlFast": "/downloads/apklaundry-ujikom.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/rahmaliabaani/ApkLaundry-UJIKOM",
+      "stars": 0
+    },
     {
       "id": "sc-329",
       "title": "Comprehensive School Management System - Lms",
@@ -14656,6 +14711,63 @@
       "downloadUrlFast": "/downloads/pengaduan-pasien-ci3.zip",
       "driveUrl": "https://drive.google.com/file/d/1fvyZUGQXsxLVVNHloEEODWuttco0x7Os/view?usp=drivesdk",
       "githubRepo": "https://github.com/syanufa11/pengaduan-pasien-ci3",
+      "stars": 0
+    },
+    {
+      "id": "sc-330",
+      "title": "Comprehensive School Management System - Klaso School Management System",
+      "slug": "klaso-school-management-system",
+      "category": "Pendidikan & Akademik",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "Multi-school management in PHP and MySQL; student records, teachers, exams, fees, results, etc.\n\nProyek riil open-source asli dari GitHub (https://github.com/judenanakwameboison/klaso-school-management-system). Dilengkapi file database lengkap (database.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Comprehensive School Management System - Klaso School Management System dengan database database.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/klaso-school-management-system/screenshot_1.webp",
+        "/screenshots/klaso-school-management-system/screenshot_2.webp",
+        "/screenshots/klaso-school-management-system/screenshot_3.webp",
+        "/screenshots/klaso-school-management-system/screenshot_4.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "04 December 2026",
+      "releaseDate": "04 December 2026",
+      "recentFastDownloads": 70,
+      "thumbnail": "/screenshots/klaso-school-management-system/screenshot_1.webp",
+      "downloadsCount": 769,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "2.1 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `klaso-school-management-system.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/klaso-school-management-system` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (judenanakwameboison/klaso-school-management-system) dengan source code lengkap",
+        "Disertai database asli (database.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=klaso-school-management-system&step=1&max=8",
+      "downloadUrlFast": "/downloads/klaso-school-management-system.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/judenanakwameboison/klaso-school-management-system",
       "stars": 0
     }
   ]
