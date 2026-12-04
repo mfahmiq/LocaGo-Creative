@@ -1,7 +1,64 @@
 {
-  "updatedAt": "04 Dec 2026, 19:56 WIB",
-  "total": 275,
+  "updatedAt": "04 Dec 2026, 22:02 WIB",
+  "total": 276,
   "items": [
+    {
+      "id": "sc-333",
+      "title": "Sistem Manajemen Laundry Kiloan - Aplikasi Kasir Laundry Berbasis Web",
+      "slug": "aplikasi-kasir-laundry-berbasis-web",
+      "category": "Layanan & Jasa",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "Aplikasi Aplikasi-Kasir-Laundry-Berbasis-Web siap pakai dengan database lengkap.\n\nProyek riil open-source asli dari GitHub (https://github.com/ridhoalfariizi/Aplikasi-Kasir-Laundry-Berbasis-Web). Dilengkapi file database lengkap (database/laundry_app.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Sistem Manajemen Laundry Kiloan - Aplikasi Kasir Laundry Berbasis Web dengan database database/laundry_app.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/aplikasi-kasir-laundry-berbasis-web/screenshot_1.webp",
+        "/screenshots/aplikasi-kasir-laundry-berbasis-web/screenshot_2.webp",
+        "/screenshots/aplikasi-kasir-laundry-berbasis-web/screenshot_3.webp",
+        "/screenshots/aplikasi-kasir-laundry-berbasis-web/screenshot_4.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "04 December 2026",
+      "releaseDate": "04 December 2026",
+      "recentFastDownloads": 86,
+      "thumbnail": "/screenshots/aplikasi-kasir-laundry-berbasis-web/screenshot_1.webp",
+      "downloadsCount": 825,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "2.1 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `aplikasi-kasir-laundry-berbasis-web.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database/laundry_app.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/aplikasi-kasir-laundry-berbasis-web` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (ridhoalfariizi/Aplikasi-Kasir-Laundry-Berbasis-Web) dengan source code lengkap",
+        "Disertai database asli (database/laundry_app.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=aplikasi-kasir-laundry-berbasis-web&step=1&max=8",
+      "downloadUrlFast": "/downloads/aplikasi-kasir-laundry-berbasis-web.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/ridhoalfariizi/Aplikasi-Kasir-Laundry-Berbasis-Web",
+      "stars": 0
+    },
     {
       "id": "sc-332",
       "title": "Pharmacy Store Management System - Medcare Hospital Management System",
