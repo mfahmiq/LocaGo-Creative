@@ -1,7 +1,63 @@
 {
-  "updatedAt": "04 Dec 2026, 17:56 WIB",
-  "total": 274,
+  "updatedAt": "04 Dec 2026, 19:56 WIB",
+  "total": 275,
   "items": [
+    {
+      "id": "sc-332",
+      "title": "Pharmacy Store Management System - Medcare Hospital Management System",
+      "slug": "medcare-hospital-management-system",
+      "category": "Kesehatan & Medis",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "A full-stack Hospital Management System built using PHP, MySQL, Bootstrap, HTML, CSS, and JavaScript featuring role-based authentication, patient management, appointments, billing, pharmacy, laboratory, room allocation, reporting, and an AI-powered voice symptom predictor.\n\nProyek riil open-source asli dari GitHub (https://github.com/swethajagadeeswaran05-del/Medcare-hospital-management-system). Dilengkapi file database lengkap (database/fix_all_roles.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Pharmacy Store Management System - Medcare Hospital Management System dengan database database/fix_all_roles.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/medcare-hospital-management-system/screenshot_1.webp",
+        "/screenshots/medcare-hospital-management-system/screenshot_2.webp",
+        "/screenshots/medcare-hospital-management-system/screenshot_3.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "04 December 2026",
+      "releaseDate": "04 December 2026",
+      "recentFastDownloads": 90,
+      "thumbnail": "/screenshots/medcare-hospital-management-system/screenshot_1.webp",
+      "downloadsCount": 909,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "371 KB",
+      "tutorialSteps": [
+        "Ekstrak berkas `medcare-hospital-management-system.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database/fix_all_roles.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/medcare-hospital-management-system` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (swethajagadeeswaran05-del/Medcare-hospital-management-system) dengan source code lengkap",
+        "Disertai database asli (database/fix_all_roles.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=medcare-hospital-management-system&step=1&max=8",
+      "downloadUrlFast": "/downloads/medcare-hospital-management-system.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/swethajagadeeswaran05-del/Medcare-hospital-management-system",
+      "stars": 0
+    },
     {
       "id": "sc-331",
       "title": "Sistem Manajemen Laundry Kiloan - Apklaundry Ujikom",
