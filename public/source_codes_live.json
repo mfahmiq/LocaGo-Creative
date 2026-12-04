@@ -18,28 +18,40 @@
       "howItWorks": "Aplikasi web berbasis Laravel, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
       "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
       "screenshots": [
-        "/screenshots/laravel-pos-management-system/screenshot_1.webp"
+        "/screenshots/laravel-pos-management-system/screenshot_1.webp",
+        "/screenshots/laravel-pos-management-system/screenshot_2.webp",
+        "/screenshots/laravel-pos-management-system/screenshot_3.webp"
       ],
       "defaultCredentials": [
         {
           "role": "Super Admin",
           "username": "admin@pos.test",
-          "password": "admin"
+          "password": "Admin@12345"
         },
         {
           "role": "Admin",
           "username": "administrator@pos.test",
-          "password": "administrator"
+          "password": "Admin@12345"
         },
         {
           "role": "Manager",
           "username": "manager@pos.test",
-          "password": "manager"
+          "password": "Admin@12345"
         },
         {
           "role": "Cashier",
           "username": "cashier@pos.test",
-          "password": "cashier"
+          "password": "Admin@12345"
+        },
+        {
+          "role": "Inventory Manager",
+          "username": "inventory@pos.test",
+          "password": "Admin@12345"
+        },
+        {
+          "role": "Accountant",
+          "username": "accountant@pos.test",
+          "password": "Admin@12345"
         }
       ],
       "updatedAt": "04 December 2026",
@@ -70,7 +82,12 @@
       "downloadUrlFast": "/downloads/laravel-pos-management-system.zip",
       "driveUrl": "",
       "githubRepo": "https://github.com/siammahfuz/laravel-pos-management-system",
-      "stars": 1
+      "stars": 1,
+      "cardSizesKb": [
+        32.5,
+        43.9,
+        57.1
+      ]
     },
     {
       "id": "sc-326",
