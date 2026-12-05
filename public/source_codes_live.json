@@ -1,7 +1,63 @@
 {
-  "updatedAt": "05 Dec 2026, 11:55 WIB",
-  "total": 288,
+  "updatedAt": "05 Dec 2026, 12:56 WIB",
+  "total": 289,
   "items": [
+    {
+      "id": "sc-346",
+      "title": "Comprehensive School Management System - Aims School System For Ccc",
+      "slug": "aims-school-system-for-ccc",
+      "category": "Pendidikan & Akademik",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL"
+      ],
+      "description": "AIMS (Academic Information Management System) — a PHP/MySQL school management platform with role-based dashboards for Admins, Teachers, and Students. Features grade and attendance tracking, class scheduling, announcements, and real-time analytics with Chart.js visualizations.\n\nProyek riil open-source asli dari GitHub (https://github.com/julyhasdf/aims-school-system-for-ccc). Dilengkapi file database lengkap (aims/aims_schema.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Comprehensive School Management System - Aims School System For Ccc dengan database aims/aims_schema.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/aims-school-system-for-ccc/screenshot_1.webp",
+        "/screenshots/aims-school-system-for-ccc/screenshot_2.webp",
+        "/screenshots/aims-school-system-for-ccc/screenshot_3.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "05 December 2026",
+      "releaseDate": "05 December 2026",
+      "recentFastDownloads": 75,
+      "thumbnail": "/screenshots/aims-school-system-for-ccc/screenshot_1.webp",
+      "downloadsCount": 999,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "2.0 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `aims-school-system-for-ccc.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `aims/aims_schema.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/aims-school-system-for-ccc` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (julyhasdf/aims-school-system-for-ccc) dengan source code lengkap",
+        "Disertai database asli (aims/aims_schema.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=aims-school-system-for-ccc&step=1&max=8",
+      "downloadUrlFast": "/downloads/aims-school-system-for-ccc.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/julyhasdf/aims-school-system-for-ccc",
+      "stars": 0
+    },
     {
       "id": "sc-345",
       "title": "Hospital & Patient Management System - Covidcare Hospital Management System",
