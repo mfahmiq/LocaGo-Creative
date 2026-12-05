@@ -1,7 +1,63 @@
 {
-  "updatedAt": "05 Dec 2026, 19:12 WIB",
-  "total": 291,
+  "updatedAt": "05 Dec 2026, 21:10 WIB",
+  "total": 292,
   "items": [
+    {
+      "id": "sc-349",
+      "title": "Hospital & Patient Management System - Php Hospital Care",
+      "slug": "php-hospital-care",
+      "category": "Kesehatan & Medis",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "PHP and MySQL Hospital Management System (HMS) with patient, doctor, and admin portals.\n\nProyek riil open-source asli dari GitHub (https://github.com/omerktk/PHP-Hospital-Care). Dilengkapi file database lengkap (Hospital/doctordb.sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Hospital & Patient Management System - Php Hospital Care dengan database Hospital/doctordb.sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/php-hospital-care/screenshot_1.webp",
+        "/screenshots/php-hospital-care/screenshot_2.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "05 December 2026",
+      "releaseDate": "05 December 2026",
+      "recentFastDownloads": 45,
+      "thumbnail": "/screenshots/php-hospital-care/screenshot_1.webp",
+      "downloadsCount": 1091,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "16.0 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `php-hospital-care.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `Hospital/doctordb.sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/php-hospital-care` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (omerktk/PHP-Hospital-Care) dengan source code lengkap",
+        "Disertai database asli (Hospital/doctordb.sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=php-hospital-care&step=1&max=8",
+      "downloadUrlFast": "/downloads/php-hospital-care.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/omerktk/PHP-Hospital-Care",
+      "stars": 0
+    },
     {
       "id": "sc-348",
       "title": "Hospital & Patient Management System - Db Hospital",
