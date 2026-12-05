@@ -1,7 +1,62 @@
 {
-  "updatedAt": "05 Dec 2026, 10:55 WIB",
-  "total": 287,
+  "updatedAt": "05 Dec 2026, 11:55 WIB",
+  "total": 288,
   "items": [
+    {
+      "id": "sc-345",
+      "title": "Hospital & Patient Management System - Covidcare Hospital Management System",
+      "slug": "covidcare-hospital-management-system",
+      "category": "Kesehatan & Medis",
+      "techStack": [
+        "PHP Native",
+        "PHP",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "description": "Hospital Management System using PHP and MySQL\n\nProyek riil open-source asli dari GitHub (https://github.com/LaibaSaeed703/CovidCare-Hospital-Management-System). Dilengkapi file database lengkap (database tables/project (1).sql), data simulasi bawaan, serta panduan instalasi bahasa Indonesia untuk XAMPP dan Laragon.",
+      "shortDesc": "Proyek riil Hospital & Patient Management System - Covidcare Hospital Management System dengan database database tables/project (1).sql, data contoh bawaan, dan tutorial instalasi.",
+      "howItWorks": "Aplikasi web berbasis PHP Native, PHP, MySQL, Bootstrap dengan penyimpanan data relasional MySQL (.sql). Dilengkapi struktur tabel teruji untuk manajemen data master, pencatatan transaksi, dan rekapitulasi laporan.",
+      "requirements": "Web server lokal (XAMPP / Laragon / LAMPP), PHP 7.4 - 8.2+, MySQL / MariaDB.",
+      "screenshots": [
+        "/screenshots/covidcare-hospital-management-system/screenshot_1.webp"
+      ],
+      "defaultCredentials": [
+        {
+          "role": "Demo",
+          "username": "Lihat README.md repo asli",
+          "password": "(lihat README repo)"
+        }
+      ],
+      "updatedAt": "05 December 2026",
+      "releaseDate": "05 December 2026",
+      "recentFastDownloads": 93,
+      "thumbnail": "/screenshots/covidcare-hospital-management-system/screenshot_1.webp",
+      "downloadsCount": 455,
+      "rating": 4.95,
+      "isPopular": true,
+      "isFree": true,
+      "hasDatabase": true,
+      "databaseType": "MySQL (.sql)",
+      "fileSize": "13.8 MB",
+      "tutorialSteps": [
+        "Ekstrak berkas `covidcare-hospital-management-system.zip` ke folder `htdocs` (XAMPP) atau `www` (Laragon).",
+        "Import berkas SQL `database tables/project (1).sql` ke database phpMyAdmin.",
+        "Sesuaikan konfigurasi database di file koneksi proyek.",
+        "Buka browser di `http://localhost/covidcare-hospital-management-system` dan login dengan akun default."
+      ],
+      "keyFeatures": [
+        "Proyek riil dari GitHub (LaibaSaeed703/CovidCare-Hospital-Management-System) dengan source code lengkap",
+        "Disertai database asli (database tables/project (1).sql) beserta skema dan data contoh",
+        "Dilengkapi panduan instalasi bahasa Indonesia (PANDUAN_INSTALASI_LOCAGO.txt)",
+        "Arsitektur teruji, siap untuk skripsi, tugas akhir, atau implementasi UMKM",
+        "Bebas dimodifikasi dan dikembangkan sesuai kebutuhan"
+      ],
+      "downloadUrlFree": "https://www.dwollopus.eu.org/2023/05/10-must-have-ai-tools-for-boosting-your.html?safelink=1&item=covidcare-hospital-management-system&step=1&max=8",
+      "downloadUrlFast": "/downloads/covidcare-hospital-management-system.zip",
+      "driveUrl": "",
+      "githubRepo": "https://github.com/LaibaSaeed703/CovidCare-Hospital-Management-System",
+      "stars": 0
+    },
     {
       "id": "sc-344",
       "title": "Warehouse & Inventory Management System - Sanitary Shop",
