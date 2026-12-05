@@ -1,0 +1,33 @@
+PANDUAN — SEHATKU (Kalkulator Biaya Online)
+=============================================
+Website kalkulator biaya online "SehatKu".
+Source code gratis by LocaGo Creative (locagocreative.my.id).
+
+CARA MEMBUKA
+------------
+1. Double-click file index.html — website langsung terbuka di browser.
+   (Tidak perlu install apa pun.)
+2. Atau upload file index.html ke hosting statis apa pun
+   (Netlify, Vercel, GitHub Pages, Niagahoster, dll).
+
+FITUR
+-----
+- Kalkulator BMI + kategori berat badan (kurus / normal / gemuk)
+- Kebutuhan kalori harian dari BMR (Mifflin-St Jeor) × faktor aktivitas
+- Berat badan 40–120 kg dan tinggi badan 140–200 cm
+- Hasil langsung terhitung, tanpa daftar
+- Konsultasi gratis soal pola makan & olahraga via WhatsApp
+
+CARA MENYESUAIKAN (edit file index.html dengan Notepad / VS Code)
+-----------------------------------------------------------------
+- Nama layanan & nomor WhatsApp : cari WA_NUMBER = "6281234567990" di bagian bawah file, ganti dengan nomor WA kamu (format: 62 + nomor).
+- Pilihan jenis kelamin & aktivitas : cari bagian const FIELDS = [ ... ] lalu ubah options dan nilai mult (faktor aktivitas).
+- Alamat & jam buka : cari bagian "Lokasi & Jam Buka" di HTML.
+- Warna tema : cari tailwind.config di <head> (warna emerald).
+
+CATATAN
+-------
+- Gambar memakai URL Unsplash — butuh internet saat pertama dibuka.
+- Semua data keranjang/booking hanya tersimpan di browser pengunjung.
+- Bebas dipakai & dimodifikasi untuk usahamu. Dilarang dijual kembali
+  sebagai produk berbayar tanpa izin LocaGo Creative.
