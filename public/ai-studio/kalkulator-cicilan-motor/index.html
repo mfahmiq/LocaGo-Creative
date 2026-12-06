@@ -1,0 +1,194 @@
+<!-- Source Code Gratis by LocaGo Creative (locagocreative.my.id) -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HitungMotor — Kalkulator Cicilan Motor | Jakarta</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { serif: ['"Playfair Display"','serif'], sans: ['Poppins','sans-serif'] }, colors: { brand: {900:'#0f172a',800:'#1e293b',700:'#0369a1',cream:'#f0f9ff',gold:'#f59e0b'} } } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .toast{transition:opacity .3s ease, transform .3s ease}
+  input[type=range]{accent-color:#0369a1}
+</style>
+</head>
+<body class="font-sans bg-stone-50 text-stone-900">
+<header class="sticky top-0 z-50 text-white shadow-lg" style="background:#0369a1">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2"><span class="text-2xl">🏍️</span><span class="font-serif font-bold text-xl tracking-wide">HitungMotor</span></a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#hitung" class="hover:opacity-80">Hitung Biaya</a>
+      <a href="#tentang" class="hover:opacity-80">Tentang</a>
+      <a href="#testimoni" class="hover:opacity-80">Testimoni</a>
+      <a href="#lokasi" class="hover:opacity-80">Kontak</a>
+    </nav>
+    <a href="#hitung" class="bg-white font-semibold px-4 py-2 rounded-full text-sm hover:bg-stone-100" style="color:#0369a1">Hitung Sekarang</a>
+  </div>
+</header>
+<section class="relative h-[520px] md:h-[600px] overflow-hidden" style="background:#0369a1">
+  <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=1600&q=80" alt="HitungMotor" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
+  <div class="relative max-w-6xl mx-auto px-4 h-full flex flex-col justify-center text-white">
+    <span class="bg-white text-xs font-bold px-3 py-1 rounded-full w-max mb-4" style="color:#0369a1">★ 4.9 — 5.600+ ulasan pelanggan</span>
+    <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight max-w-xl">Cicilan Motor Itu<br>Bisa <span class='text-sky-300'>Dihitung Dulu</span>.</h1>
+    <p class="mt-4 text-base md:text-lg text-white/85 max-w-lg">Kalkulator cicilan motor — pilih harga, tenor, DP, dan bunga, cicilan per bulannya langsung keluar. Gratis, tanpa daftar, tanpa data pribadi.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="#hitung" class="bg-white font-semibold px-6 py-3 rounded-full hover:bg-stone-100" style="color:#0369a1">Hitung Biaya</a>
+      <a href="#lokasi" class="border-2 border-white/70 px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-stone-900">Hubungi Kami</a>
+    </div>
+    <div class="mt-8 flex gap-6 text-sm text-white/80"><span>🕖 Buka 08.00 – 20.00 WIB</span><span>📍 Jakarta</span><span>✅ 5.600+ perhitungan sudah dibuat</span></div>
+  </div>
+</section>
+<section class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">🏍️</div><h3 class="font-semibold mt-2">Semua Harga Motor</h3><p class="text-sm text-stone-500 mt-1">Rp18jt sampai Rp75jt</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">📅</div><h3 class="font-semibold mt-2">Tenor Fleksibel</h3><p class="text-sm text-stone-500 mt-1">12, 24, atau 36 bulan</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">💰</div><h3 class="font-semibold mt-2">DP & Bunga Jelas</h3><p class="text-sm text-stone-500 mt-1">DP 10–30%, bunga 0,8–1,2%</p></div>
+<div class="bg-white rounded-2xl p-5 shadow text-center"><div class="text-3xl">📊</div><h3 class="font-semibold mt-2">Langsung Terhitung</h3><p class="text-sm text-stone-500 mt-1">Tanpa daftar</p></div>
+</section>
+<section id="hitung" class="max-w-6xl mx-auto px-4 py-8">
+  <h2 class="font-serif text-3xl md:text-4xl font-bold text-center">Hitung Cicilan Motormu</h2>
+  <p class="text-center text-stone-500 mt-2">Pilih harga motor, tenor, DP, dan bunga — cicilan per bulannya langsung terhitung.</p>
+  <div class="grid md:grid-cols-2 gap-6 mt-8">
+    <div class="bg-white rounded-3xl shadow p-7">
+      <h3 class="font-serif text-xl font-bold">Pilih Kebutuhanmu</h3>
+      <div id="calcFields" class="space-y-5 mt-5"></div>
+    </div>
+    <div class="rounded-3xl shadow p-7 text-white flex flex-col" style="background:#0369a1">
+      <h3 class="font-serif text-2xl font-bold">Cicilan per Bulan</h3>
+      <p id="calcDetail" class="mt-3 text-sm text-white/85 leading-relaxed"></p>
+      <p class="mt-4 text-sm text-white/70">Estimasi Total</p>
+      <p id="calcTotal" class="font-serif font-bold text-4xl md:text-5xl mt-1">Rp0</p>
+      <p id="calcNote" class="text-xs text-white/70 mt-2">Cicilan dihitung dengan bunga flat: pokok = harga × (1 − DP), cicilan = pokok × (1 + bunga × tenor) / tenor. Hitungan ini simulasi — cicilan sebenarnya mengikuti kebijakan leasing & dealer.</p>
+      <div class="border-t border-white/30 mt-5 pt-5 space-y-3">
+        <label class="block text-sm font-medium">Nama Lengkap
+          <input id="custName" type="text" placeholder="cth: Budi Santoso" class="mt-1 w-full border rounded-lg px-3 py-2 text-sm text-stone-900">
+        </label>
+        <label class="block text-sm font-medium">Nomor WhatsApp
+          <input id="custPhone" type="tel" placeholder="cth: 081234567890" class="mt-1 w-full border rounded-lg px-3 py-2 text-sm text-stone-900">
+        </label>
+        <button id="btnOrder" onclick="sendOrderWA()" class="w-full bg-white font-semibold py-3 rounded-full hover:bg-stone-100 text-sm" style="color:#0369a1">📲 Konsultasi via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="tentang" class="max-w-6xl mx-auto px-4 py-8 grid md:grid-cols-2 gap-10 items-center">
+  <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=1000&q=80" alt="Tentang HitungMotor" class="rounded-3xl shadow-2xl w-full h-72 object-cover">
+  <div>
+    <h2 class="font-serif text-3xl md:text-4xl font-bold">Beli Motor Jangan Asal Tanda Tangan</h2>
+    <p class="mt-4 text-stone-600 leading-relaxed">HitungMotor hadir supaya kamu tahu dulu cicilan per bulannya sebelum ke dealer: berapa pokok kreditmu, berapa total bunganya, dan apakah cicilannya masuk akal buat gajimu. 5.600+ perhitungan sudah dibuat di sini — semuanya gratis, tanpa daftar, tanpa data pribadi.</p>
+    <ul class="mt-5 space-y-2 text-stone-700"><li>✔ Rumus cicilan bunga flat yang transparan</li><li>✔ Rincian pokok, bunga, dan total bayar yang jelas</li><li>✔ Tanpa daftar, tanpa data pribadi</li></ul>
+  </div>
+</section>
+<section id="testimoni" class="max-w-6xl mx-auto px-4 py-14">
+  <h2 class="font-serif text-3xl md:text-4xl font-bold text-center">Kata Mereka</h2>
+  <div class="grid md:grid-cols-3 gap-5 mt-8"><div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Saya hitung dulu di sini sebelum ke dealer. Cicilan yang ditawarkan dealer ternyata sama, jadi saya berani nego."</p><p class="mt-4 font-semibold">— Raka, Jakarta</p></div>
+<div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Akhirnya paham kenapa DP besar bikin cicilan ringan. Saya ambil DP 30% dan cicilannya jauh lebih enteng."</p><p class="mt-4 font-semibold">— Dewi, Tangerang</p></div>
+<div class="bg-white rounded-2xl p-6 shadow"><div class="text-amber-500 text-lg">★★★★★</div><p class="mt-3 text-stone-600">"Simpel dan jelas. Saya cek tenor 12 vs 36 bulan, langsung kelihatan selisih total bunganya."</p><p class="mt-4 font-semibold">— Pak Budi, Bekasi</p></div></div>
+</section>
+<section id="lokasi" class="max-w-6xl mx-auto px-4 pb-14 grid md:grid-cols-2 gap-6">
+  <div class="bg-white rounded-3xl p-7 shadow">
+    <h3 class="font-serif text-2xl font-bold">📍 Lokasi &amp; Jam Buka</h3>
+    <p class="mt-3 text-stone-600">Jl. Raya Bekasi No. 120, Jakarta Timur 13910<br>(Dekat Terminal Pulo Gadung)</p>
+    <table class="mt-4 w-full text-sm">
+      <tr class="border-b"><td class="py-2 font-medium">Senin – Jumat</td><td class="py-2 text-right">08.00 – 20.00 WIB</td></tr>
+      <tr class="border-b"><td class="py-2 font-medium">Sabtu – Minggu</td><td class="py-2 text-right">09.00 – 17.00 WIB</td></tr>
+    </table>
+    <p class="mt-4 text-sm text-stone-500">📞 0812-3456-7994 &nbsp;•&nbsp; 📸 @hitungmotor.id</p>
+  </div>
+  <div class="text-white rounded-3xl p-7 shadow" style="background:#0369a1">
+    <h3 class="font-serif text-2xl font-bold">Butuh Bantuan?</h3>
+    <p class="mt-3 text-white/80 text-sm">Hitung cicilan motormu di kalkulator di atas, lalu chat kami untuk konsultasi gratis soal pilihan motor & tenor yang paling pas.</p>
+    <a href="#hitung" class="inline-block mt-5 bg-white font-semibold px-6 py-3 rounded-full hover:bg-stone-100" style="color:#0369a1">Hitung Biaya Dulu</a>
+  </div>
+</section>
+<footer class="text-white/70 text-center py-6 text-sm" style="background:#1c1917">
+  © 2026 HitungMotor • Source Code Gratis by LocaGo Creative (locagocreative.my.id)
+</footer>
+<div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 text-white text-sm font-medium px-5 py-3 rounded-full shadow-xl z-[80] pointer-events-none" style="background:#0369a1">Berhasil</div>
+<script>
+const WA_NUMBER = "6281234567994";
+const FIELDS = [{"id": "harga", "label": "Harga Motor (OTR)", "type": "select", "options": [{"value": "18000000", "label": "Rp18.000.000", "price": 0}, {"value": "25000000", "label": "Rp25.000.000", "price": 0}, {"value": "35000000", "label": "Rp35.000.000", "price": 0}, {"value": "50000000", "label": "Rp50.000.000", "price": 0}, {"value": "75000000", "label": "Rp75.000.000", "price": 0}]}, {"id": "tenor", "label": "Tenor Cicilan", "type": "select", "options": [{"value": "12", "label": "12 bulan", "price": 0}, {"value": "24", "label": "24 bulan", "price": 0}, {"value": "36", "label": "36 bulan", "price": 0}]}, {"id": "bunga", "label": "Bunga Flat per Bulan", "type": "select", "options": [{"value": "0.008", "label": "0,8% per bulan", "price": 0}, {"value": "0.01", "label": "1% per bulan", "price": 0}, {"value": "0.012", "label": "1,2% per bulan", "price": 0}]}, {"id": "dp", "label": "Uang Muka (DP)", "type": "radio", "options": [{"value": "0.1", "label": "DP 10%", "mult": 1}, {"value": "0.2", "label": "DP 20%", "mult": 1}, {"value": "0.3", "label": "DP 30%", "mult": 1}]}];
+const fmt = n => "Rp" + n.toLocaleString("id-ID");
+function renderFields(){
+  document.getElementById("calcFields").innerHTML = FIELDS.map(f => {
+    if (f.type === "select"){
+      return `<label class="block text-sm font-medium">${f.label}
+        <select id="f_${f.id}" onchange="recalc()" class="mt-1 w-full border rounded-lg px-3 py-2 text-sm">
+          ${f.options.map(o => `<option value="${o.value}" data-price="${o.price||0}" data-disc="${o.disc||0}" data-mult="${o.mult||1}">${o.label}</option>`).join("")}
+        </select></label>`;
+    }
+    if (f.type === "range"){
+      return `<label class="block text-sm font-medium">${f.label}: <span id="f_${f.id}_val" class="font-bold">${f.value} ${f.unit}</span>
+        <input id="f_${f.id}" type="range" min="${f.min}" max="${f.max}" step="${f.step}" value="${f.value}" oninput="document.getElementById('f_${f.id}_val').textContent = this.value + ' ${f.unit}'; recalc()" class="mt-1 w-full">
+        <span class="text-xs text-stone-400 font-normal">${f.min} – ${f.max} ${f.unit}</span></label>`;
+    }
+    if (f.type === "radio"){
+      return `<div><p class="text-sm font-medium mb-2">${f.label}</p><div class="flex flex-wrap gap-2">
+        ${f.options.map((o,i) => `<label class="cursor-pointer"><input type="radio" name="f_${f.id}" value="${o.value}" data-mult="${o.mult||1}" data-price="${o.price||0}" ${i===0?"checked":""} onchange="recalc()" class="peer sr-only"><span class="inline-block border rounded-full px-4 py-2 text-sm font-medium peer-checked:bg-stone-900 peer-checked:text-white">${o.label}</span></label>`).join("")}
+      </div></div>`;
+    }
+    return "";
+  }).join("");
+}
+function fieldVal(id){
+  const el = document.getElementById("f_" + id);
+  if (!el) return null;
+  if (el.tagName === "SELECT") return { value: el.value, price: +el.selectedOptions[0].dataset.price, disc: +el.selectedOptions[0].dataset.disc, mult: +el.selectedOptions[0].dataset.mult, label: el.selectedOptions[0].textContent };
+  if (el.type === "range") return { value: +el.value };
+  return null;
+}
+function radioVal(id){
+  const r = document.querySelector(`input[name="f_${id}"]:checked`);
+  if (!r) return null;
+  return { value: r.value, price: +r.dataset.price, mult: +r.dataset.mult, label: r.parentElement.textContent.trim() };
+}
+function compute(){
+  const harga = fieldVal("harga");
+  const tenor = fieldVal("tenor");
+  const bunga = fieldVal("bunga");
+  const dp = radioVal("dp");
+  const pokok = +harga.value * (1 - +dp.value);
+  const n = +tenor.value;
+  const b = +bunga.value;
+  const cicilan = Math.round(pokok * (1 + b * n) / n);
+  const totalBunga = Math.round(pokok * b * n);
+  const totalBayar = Math.round(pokok + totalBunga);
+  const detail = "<b>Harga motor " + harga.label + "</b><br>" +
+    "Uang muka (" + dp.label + "): " + (Math.round(+harga.value * +dp.value)).toLocaleString("id-ID") + " dibayar di awal<br>" +
+    "Pokok kredit: Rp" + Math.round(pokok).toLocaleString("id-ID") + "<br>" +
+    "Tenor: " + tenor.label + "<br>" +
+    "Bunga flat: " + bunga.label + "<br><br>" +
+    "Total bunga: Rp" + totalBunga.toLocaleString("id-ID") + "<br>" +
+    "Total yang dibayar: Rp" + totalBayar.toLocaleString("id-ID") + " selama " + n + " bulan.";
+  return { total: cicilan, detail };
+}
+function recalc(){
+  const r = compute();
+  document.getElementById("calcTotal").textContent = fmt(r.total);
+  document.getElementById("calcDetail").innerHTML = r.detail;
+  window.__lastCalc = r;
+}
+let toastTimer;
+function showToast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.opacity = "1"; el.style.transform = "translate(-50%, 0)";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>{ el.style.opacity = "0"; el.style.transform = "translate(-50%, 1rem)"; }, 2200);
+}
+function sendOrderWA(){
+  const name = document.getElementById("custName").value.trim();
+  if (!name){ showToast("Isi nama lengkap dulu ya"); document.getElementById("custName").focus(); return; }
+  const r = window.__lastCalc || compute();
+  const lines = [`Halo HitungMotor! Saya ${name}, mau tanya soal:`, ``, r.detail.replace(/<[^>]+>/g, ""), ``, `Estimasi total: ${fmt(r.total)}`, ``, `Mohon info selengkapnya. Terima kasih!`];
+  window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join(String.fromCharCode(10)))}`, "_blank");
+}
+renderFields();
+recalc();
+</script>
+</body>
+</html>

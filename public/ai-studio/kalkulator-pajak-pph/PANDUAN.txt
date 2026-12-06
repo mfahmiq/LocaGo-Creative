@@ -1,0 +1,33 @@
+PANDUAN — HITUNGPAJAK (Kalkulator Biaya Online)
+=============================================
+Website kalkulator biaya online "HitungPajak".
+Source code gratis by LocaGo Creative (locagocreative.my.id).
+
+CARA MEMBUKA
+------------
+1. Double-click file index.html — website langsung terbuka di browser.
+   (Tidak perlu install apa pun.)
+2. Atau upload file index.html ke hosting statis apa pun
+   (Netlify, Vercel, GitHub Pages, Niagahoster, dll).
+
+FITUR
+-----
+- Kalkulator PPh 21 + tarif progresif (5% / 15% / 25% / 30%)
+- Gaji bulanan Rp5–30 juta dan status PTKP TK/0, K/0, K/1, K/2
+- Rincian penghasilan bruto, biaya jabatan, neto & PKP otomatis
+- Hasil langsung terhitung, tanpa daftar
+- Konsultasi pajak gratis via WhatsApp
+
+CARA MENYESUAIKAN (edit file index.html dengan Notepad / VS Code)
+-----------------------------------------------------------------
+- Nama layanan & nomor WhatsApp : cari WA_NUMBER = "6281234568000" di bagian bawah file, ganti dengan nomor WA kamu (format: 62 + nomor).
+- Pilihan gaji & PTKP : cari bagian const FIELDS = [ ... ] lalu ubah options gaji dan price (nilai PTKP).
+- Alamat & jam buka : cari bagian "Lokasi & Jam Buka" di HTML.
+- Warna tema : cari tailwind.config di <head> (warna teal).
+
+CATATAN
+-------
+- Gambar memakai URL Unsplash — butuh internet saat pertama dibuka.
+- Semua data keranjang/booking hanya tersimpan di browser pengunjung.
+- Bebas dipakai & dimodifikasi untuk usahamu. Dilarang dijual kembali
+  sebagai produk berbayar tanpa izin LocaGo Creative.
